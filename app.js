@@ -37,6 +37,7 @@
         noBossHp:'ยังไม่มี HP บอส',waitOrManual:'รอโหลดข้อมูล หรือใช้โหมดกรอก Max HP เอง',enterScore:'ใส่คะแนนก่อน',enterScoreExample:'ตัวอย่าง 25,000 / 60,000 และเวลา 180 วินาที',partialNote:'≈ = คะแนนอยู่กลาง segment จึงประมาณ Damage แบบ linear ภายใน HP bar นั้น ส่วนคะแนนที่จบตรงขอบ segment ใช้ค่า curve ตรง ๆ',
         resCurrent:'RES % ใช้ raw snapshot ปัจจุบัน',resUnavailable:'รอบนี้หา historical raw snapshot ที่เชื่อถือได้ไม่เจอ จึงไม่ใส่ %',historySnapshot:'Historical raw snapshot',
         shiyuAppTitle:'Shiyu Defense — Boss HP',shiyuSubtitle:'เลือก Season → เว็บดึงเฉพาะ <b>Stage สุดท้าย</b> ของ Shiyu Defense → แสดงห้องย่อยของด่านนั้นและ <b>Max HP</b> ของศัตรูหลักแต่ละห้อง พร้อมสแกน HP Inflation ย้อนหลัง',shiyuBossPanel:'1. เลือกบอส Shiyu Defense',shiyuSeasonLabel:'รอบ Shiyu Defense',shiyuLoadingCurve:'อ่าน Season / Stage / HP…',shiyuNote:'Shiyu Defense ไม่มี HP Score curve แบบ Deadly Assault เว็บจึงอ่าน <b>Stage สุดท้ายเท่านั้น</b> แล้วแยกห้องย่อยของด่านนั้น (รอบปัจจุบันมี 3 ห้อง) โดยใช้ศัตรูที่มี HP สูงสุดในแต่ละห้องเป็น Main Enemy',shiyuHistoryDesc:'ย้อนดูเฉพาะ Stage สุดท้ายของ Shiyu Defense แต่ละรอบ แล้วเทียบ Max HP ของศัตรูตัวเดิมเมื่อกลับมาอีกครั้ง',shiyuHistoryEmptyDesc:'ระบบจะค้นเฉพาะ Stage สุดท้ายของ Shiyu Defense Critical Node ทุก Season ที่ฐานข้อมูลยังเก็บไว้ และจับศัตรูด้วย Monster ID ก่อน แล้วใช้ชื่อเป็น fallback',shiyuHpInfo:'ข้อมูล HP',room:'ห้อง',mainEnemies:'บอส / ห้อง',criticalNode:'Critical Node',shiyuNoBoss:'ไม่พบข้อมูล 3 ห้องย่อยของ Stage สุดท้ายใน Season นี้',shiyuHistoryMode:'Shiyu Defense · Critical Node',
+        compareTitle:'5. เทียบคะแนนข้ามรอบ',compareDesc:'ใส่ HP Score ของบอสและรอบที่เลือกไว้ด้านบน เว็บจะแปลงเป็นดาเมจจริงด้วย HP curve ของรอบนั้น แล้วดูว่าดาเมจเท่าเดิมจะได้กี่คะแนนในรอบอื่นของบอสตัวเดียวกัน โดยใช้ curve ของแต่ละรอบ ไม่ได้คิดเป็น % HP ตรงๆ',compareFrom:'จากรอบ',compareBtn:'เทียบทุกรอบ',
       },
       en:{
         appTitle:'Deadly Assault Damage',
@@ -50,6 +51,7 @@
         physical:'Physical',fire:'Fire',ice:'Ice',electric:'Electric',ether:'Ether',wind:'Wind',Weak:'Weak',Resist:'Resist',Neutral:'Neutral',Unknown:'Unknown',bossStatsNote:'RES % is shown only when a real <code>*_damage_res</code> value exists in monster data. DA room data may override Weak/Resist classification. If the stage only says Weak/Resist without a numeric value, the site shows the status and does not guess a percentage.',
         noLiveBoss:'No boss data',manualHint:'Open fallback mode and enter Max HP manually.',hardMode:'Hard Mode',stage:'Stage',appearances:'Appearances',firstHp:'First HP',latestHp:'Latest HP',totalInflation:'Total inflation',avgReturn:'Avg / return',firstSeason:'First season',latestSeason:'Latest season',maxHpHistory:'Max HP history',chartDesc:'Trend shows the direction · Bars compare each HP from a zero baseline and show % vs previous.',season:'Season',date:'Date',mode:'Mode',maxHp:'Max HP',previous:'Δ Previous',first:'Δ First',hpIndex:'HP Index',firstAppearance:'First',vsPrevious:'vs previous',damage:'Damage',bossHpDealt:'Boss HP Dealt',topDps:'Top DPS',curve:'Curve',bossHp:'Boss HP',ofBaseline:'of baseline',partialSegment:'partial segment',noBossHp:'No boss HP yet',waitOrManual:'Wait for data or use manual Max HP mode.',enterScore:'Enter a score first',enterScoreExample:'Example: 25,000 / 60,000 and 180 seconds.',partialNote:'≈ means the score ends inside a segment, so Damage is estimated linearly within that HP bar. Scores exactly on segment boundaries use the curve directly.',resCurrent:'RES % uses the current raw snapshot',resUnavailable:'No trustworthy historical raw snapshot was found for this season, so no % is shown',historySnapshot:'Historical raw snapshot',
         shiyuAppTitle:'Shiyu Defense — Boss HP',shiyuSubtitle:'Select a Season → the site reads only the <b>final Shiyu Defense stage</b> → view each sub-room and its main enemy’s <b>Max HP</b>, with historical HP Inflation tracking.',shiyuBossPanel:'1. Select Shiyu Defense Boss',shiyuSeasonLabel:'Shiyu Defense Season',shiyuLoadingCurve:'Reading Season / Stage / HP…',shiyuNote:'Shiyu Defense does not use the Deadly Assault HP Score curve. The site reads <b>only the final stage</b> and expands its sub-rooms (3 rooms in the current format), using the highest-HP enemy in each room as the Main Enemy.',shiyuHistoryDesc:'Scan only the final Shiyu Defense stage from each historical season and compare Max HP when the same enemy returns.',shiyuHistoryEmptyDesc:'The tool scans only the final stage of every stored Shiyu Defense Critical Node season, matching the same enemy by Monster ID first and exact name as fallback.',shiyuHpInfo:'HP Information',room:'Room',mainEnemies:'Bosses / rooms',criticalNode:'Critical Node',shiyuNoBoss:'No final-stage Shiyu room data found in this Season',shiyuHistoryMode:'Shiyu Defense · Critical Node',
+        compareTitle:'5. Cross-rotation score',compareDesc:'Enter your HP Score on the boss and season picked above. The site turns it into real damage with that season’s HP curve, then works out what the same damage would score on every other rotation of this boss — using each rotation’s curve, not a straight % of HP.',compareFrom:'From',compareBtn:'Compare all rotations',
       }
     };
     const localizedSeasonDetailCache = new Map();
@@ -94,6 +96,8 @@
       seasonDetailCache: new Map(),
       historyCache: new Map(),
       historyScanToken: 0,
+      compareScanToken: 0,
+      lastCompare: null,
       resistanceLookupToken: 0,
       dataLoadToken: 0,
       lang: (localStorage.getItem('zzzDaLang') === 'en' ? 'en' : 'th'),
@@ -116,7 +120,9 @@
       historyStatus: $('historyStatus'), historyStatusText: $('historyStatusText'), historyContent: $('historyContent'),
       langSwitch: $('langSwitch'), endgameSwitch: $('endgameSwitch'), appRoot: $('appRoot'), calculatorPanel: $('calculatorPanel'),
       manualFallback: $('manualFallback'), historyModeField: $('historyModeField'), bossPanelTitle: $('bossPanelTitle'), seasonLabelText: $('seasonLabelText'),
-      scoreNote: $('scoreNote'), historyTitleText: $('historyTitleText'), historyDescText: $('historyDescText'), seasonInfoLabel: $('seasonInfoLabel'), seasonMetricLabel: $('seasonMetricLabel')
+      scoreNote: $('scoreNote'), historyTitleText: $('historyTitleText'), historyDescText: $('historyDescText'), seasonInfoLabel: $('seasonInfoLabel'), seasonMetricLabel: $('seasonMetricLabel'),
+      comparePanel: $('comparePanel'), compareSource: $('compareSource'), compareScore: $('compareScore'), compareBtn: $('compareBtn'),
+      compareStatus: $('compareStatus'), compareStatusText: $('compareStatusText'), compareContent: $('compareContent')
     };
 
     function applyStaticTranslations() {
@@ -157,6 +163,7 @@
       if (els.calculatorPanel) els.calculatorPanel.hidden = shiyu;
       if (els.manualFallback) els.manualFallback.hidden = shiyu;
       if (els.historyModeField) els.historyModeField.hidden = shiyu;
+      if (els.comparePanel) els.comparePanel.hidden = shiyu;
       if (els.bossPanelTitle) els.bossPanelTitle.textContent = shiyu ? t('shiyuBossPanel') : t('bossPanel');
       if (els.seasonLabelText) els.seasonLabelText.textContent = shiyu ? t('shiyuSeasonLabel') : t('seasonLabel');
       if (els.scoreNote) els.scoreNote.innerHTML = shiyu ? t('shiyuNote') : t('scoreNote');
@@ -192,7 +199,7 @@
       state.version=null; state.liveVersion=null; state.betaVersion=null; state.activeSeasonVersion=null;
       state.seasonId=null; state.seasonMeta=null; state.currentSeasonId=null; state.seasons=[]; state.seasonIndex=null;
       state.bosses=[]; state.modes={normal:null,hard:null}; state.activeMode='normal'; state.rates=type==='da' ? FALLBACK_RATES : [];
-      state.selectedBossIndex=-1; state.historyCache.clear(); state.lastHistoryRender=null; state.historyScanToken+=1; state.resistanceLookupToken+=1;
+      state.selectedBossIndex=-1; state.historyCache.clear(); state.lastHistoryRender=null; state.historyScanToken+=1; state.resistanceLookupToken+=1; state.compareScanToken+=1; state.lastCompare=null;
       applyStaticTranslations(); renderModeSwitch(); renderBosses(); updateSeasonInfo();
       if (els.historyModeSelect) els.historyModeSelect.value='normal';
       if (els.historyContent) els.historyContent.innerHTML=`<div class="history-empty"><strong>${escapeHtml(t('historyEmptyTitle'))}</strong>${escapeHtml(isShiyuMode() ? t('shiyuHistoryEmptyDesc') : t('historyEmptyDesc'))}</div>`;
@@ -349,6 +356,10 @@
     // HoYoLAB blocks browser-side requests. Newer patch boundaries are merged in
     // automatically from official ZZZ Update Announcement posts when available.
     const ZZZ_PATCH_FALLBACK_TIMELINE = [
+      // 3.2-3.4 dates from the official launch announcements (Sep 9, Oct 21, Dec 2 2026).
+      ['3.4', Date.parse('2026-12-02T06:00:00+08:00')],
+      ['3.3', Date.parse('2026-10-21T06:00:00+08:00')],
+      ['3.2', Date.parse('2026-09-09T06:00:00+08:00')],
       ['3.1', Date.parse('2026-07-29T06:00:00+08:00')],
       ['3.0', Date.parse('2026-06-17T06:00:00+08:00')],
       ['2.8', Date.parse('2026-05-06T06:00:00+08:00')],
@@ -629,9 +640,36 @@
         if (livePatch) return livePatch;
       }
 
+      const estimated = estimatedPatchForSeason(season);
+      if (estimated !== null) return estimated;
+
       // Historical/offline fallback.
       for (const [version, releaseAt] of ZZZ_PATCH_TIMELINE) {
         if (season.start >= releaseAt) return version;
+      }
+      return '';
+    }
+
+    // ZZZ patches run about 6 weeks. For a season past the newest known patch,
+    // guess from Nanoka's live/beta version numbers and mark it with "~";
+    // if there is nothing to guess from, show no patch rather than a wrong one.
+    const PATCH_CYCLE_MS = 42 * 86400000;
+    const PATCH_CYCLE_SLACK_MS = 2 * 86400000;
+    function comparePatchVersion(a, b) {
+      const [a1=0,a2=0] = String(a).split('.').map(Number);
+      const [b1=0,b2=0] = String(b).split('.').map(Number);
+      return (a1 - b1) || (a2 - b2);
+    }
+    function estimatedPatchForSeason(season) {
+      const newest = ZZZ_PATCH_TIMELINE[0];
+      if (!newest) return null;
+      const [newestVersion, newestStart] = newest;
+      if (season.start < newestStart + PATCH_CYCLE_MS - PATCH_CYCLE_SLACK_MS) return null;
+      const later = [...new Set([normalizePatchVersion(state.liveVersion), normalizePatchVersion(state.betaVersion)])]
+        .filter(v => v && comparePatchVersion(v, newestVersion) > 0)
+        .sort(comparePatchVersion);
+      for (let i = later.length - 1; i >= 0; i--) {
+        if (season.start >= newestStart + PATCH_CYCLE_MS * (i + 1) - PATCH_CYCLE_SLACK_MS) return `~${later[i]}`;
       }
       return '';
     }
@@ -1805,6 +1843,7 @@
         els.bossList.innerHTML = `<div class="results-empty" style="padding:28px 10px"><strong>${escapeHtml(isShiyuMode()?t('shiyuNoBoss'):t('noLiveBoss'))}</strong>${isShiyuMode()?'':escapeHtml(t('manualHint'))}</div>`;
         els.selectedBossLabel.textContent = t('noBossSelected');
         renderBossDetails();
+        refreshCompareSource();
         return;
       }
       els.bossList.innerHTML = state.bosses.map((b,i)=>`
@@ -1820,6 +1859,7 @@
         calculate();
       }));
       const b = state.bosses[state.selectedBossIndex];
+      refreshCompareSource();
       els.selectedBossLabel.textContent = b ? `${isShiyuMode() ? 'Shiyu · ' : (state.activeMode === 'hard' ? 'DA Hard · ' : '')}${b.name} · ${compact(b.maxHp)} HP` : t('noBossSelected');
       renderBossDetails();
     }
@@ -2043,40 +2083,26 @@
         <div class="history-note">${escapeHtml(tr('HP Index ใช้ครั้งแรก = 100. การจับ “บอสตัวเดิม” ใช้ Monster ID ก่อน และใช้ชื่อ exact match เป็น fallback.','HP Index uses the first appearance = 100. Same-boss matching uses Monster ID first, then exact name as fallback.'))} ${skipped ? escapeHtml(tr(`มี ${skipped} Season ที่โหลดไม่ได้และถูกข้าม.`,`${skipped} Seasons failed to load and were skipped.`)) : ''}</div>`;
     }
 
-    async function scanBossHistory() {
-      const target = selectedHistoryBoss();
-      const modeKey = isShiyuMode() ? 'shiyu' : els.historyModeSelect.value;
-      if (!target || !state.version || !state.seasons.length) {
-        setHistoryStatus(tr('ยังไม่มี Season/Boss ให้สแกน','No Season/Boss available to scan'));
-        return;
-      }
-      const cacheKey = `${state.endgameType}|${state.liveVersion || state.version}|${state.betaVersion || ''}|${modeKey}|${Number(target.monsterId||0)}|${normalizeBossName(target.name)}`;
-      if (state.historyCache.has(cacheKey)) {
-        const cached = state.historyCache.get(cacheKey);
-        setHistoryStatus(tr(`ใช้ cache · พบ ${cached.rows.length} ครั้งจาก ${state.seasons.length} Season`,`Using cache · ${cached.rows.length} appearances across ${state.seasons.length} Seasons`));
-        renderHistory(cached.rows, target, modeKey, cached.skipped);
-        return;
-      }
+    function historyScanKey(target, modeKey) {
+      return `${state.endgameType}|${state.liveVersion || state.version}|${state.betaVersion || ''}|${modeKey}|${Number(target.monsterId||0)}|${normalizeBossName(target.name)}`;
+    }
 
-      const token = ++state.historyScanToken;
-      els.scanHistoryBtn.disabled = true;
+    // Reads every known season and returns each appearance of the target boss.
+    // DA rows keep their HP curve (rates) so scores can be converted later.
+    async function collectBossAppearances(target, modeKey, isCancelled, onProgress) {
       const seasons = [...state.seasons].reverse(); // oldest -> newest
-      let done = 0, skipped = 0;
+      let done = 0, skipped = 0, cursor = 0;
       const found = [];
-      setHistoryStatus(tr(`กำลังสแกน 0 / ${seasons.length} Season…`,`Scanning 0 / ${seasons.length} Seasons…`), true);
-
-      let cursor = 0;
       const one = async () => {
-        while (cursor < seasons.length && token === state.historyScanToken) {
-          const index = cursor++;
-          const season = seasons[index];
+        while (cursor < seasons.length && !isCancelled()) {
+          const season = seasons[cursor++];
           try {
             const detail = await fetchSeasonDetailCached(season.version || state.version, season.id, state.endgameType);
             if (isShiyuMode()) {
               const bosses=extractShiyuBosses(detail);
               const hits=bosses.filter(b=>sameBoss(b,target)).sort((a,b)=>b.maxHp-a.maxHp);
               const hit=hits[0];
-              if (hit) found.push({seasonId:season.id,start:season.start,end:season.end,maxHp:hit.maxHp,baseHp:hit.baseHp,stage:hit.stage,room:hit.roomIndex,monsterId:hit.monsterId,bossName:hit.name,mode:'shiyu',modeLabel:`${t('criticalNode')}${season.isBeta?' · Beta':''}`});
+              if (hit) found.push({seasonId:season.id,start:season.start,end:season.end,isBeta:Boolean(season.isBeta),maxHp:hit.maxHp,baseHp:hit.baseHp,stage:hit.stage,room:hit.roomIndex,monsterId:hit.monsterId,bossName:hit.name,mode:'shiyu',modeLabel:`${t('criticalNode')}${season.isBeta?' · Beta':''}`});
             } else {
               const picked = chooseDaModes(detail);
               const mode = modeKey === 'hard' ? picked.hard : picked.normal;
@@ -2086,8 +2112,8 @@
                   const bosses = extractBosses(detail, mode, rates);
                   const hit = bosses.find(b => sameBoss(b, target));
                   if (hit) found.push({
-                    seasonId:season.id, start:season.start, end:season.end,
-                    maxHp:hit.maxHp, baseHp:hit.baseHp, stage:hit.stage,
+                    seasonId:season.id, start:season.start, end:season.end, isBeta:Boolean(season.isBeta),
+                    maxHp:hit.maxHp, baseHp:hit.baseHp, stage:hit.stage, rates,
                     monsterId:hit.monsterId, bossName:hit.name,
                     mode:modeKey, modeLabel:`${modeKey === 'hard' ? 'DA Hard' : 'Normal DA'}${season.isBeta ? ' · Beta' : ''}`
                   });
@@ -2099,18 +2125,160 @@
             console.warn('History season skipped', season.id, err);
           } finally {
             done += 1;
-            if (token === state.historyScanToken) setHistoryStatus(tr(`กำลังสแกน ${done} / ${seasons.length} Season · พบ ${found.length} ครั้ง${skipped ? ` · ข้าม ${skipped}` : ''}`,`Scanning ${done} / ${seasons.length} Seasons · ${found.length} appearances${skipped ? ` · skipped ${skipped}` : ''}`), true);
+            if (!isCancelled() && onProgress) onProgress(done, seasons.length, found.length, skipped);
           }
         }
       };
-
       await Promise.all(Array.from({length:Math.min(4,seasons.length)},()=>one()));
-      if (token !== state.historyScanToken) return;
       found.sort((a,b)=>(a.start||0)-(b.start||0) || Number(a.seasonId)-Number(b.seasonId));
-      state.historyCache.set(cacheKey, {rows:found, skipped});
-      setHistoryStatus(tr(`สแกนเสร็จ · พบ ${found.length} ครั้งจาก ${seasons.length} Season${skipped ? ` · ข้าม ${skipped}` : ''}`,`Scan complete · ${found.length} appearances across ${seasons.length} Seasons${skipped ? ` · skipped ${skipped}` : ''}`));
-      renderHistory(found, target, modeKey, skipped);
+      return {rows:found, skipped, total:seasons.length};
+    }
+
+    async function scanBossHistory() {
+      const target = selectedHistoryBoss();
+      const modeKey = isShiyuMode() ? 'shiyu' : els.historyModeSelect.value;
+      if (!target || !state.version || !state.seasons.length) {
+        setHistoryStatus(tr('ยังไม่มี Season/Boss ให้สแกน','No Season/Boss available to scan'));
+        return;
+      }
+      const cacheKey = historyScanKey(target, modeKey);
+      if (state.historyCache.has(cacheKey)) {
+        const cached = state.historyCache.get(cacheKey);
+        setHistoryStatus(tr(`ใช้ cache · พบ ${cached.rows.length} ครั้งจาก ${state.seasons.length} Season`,`Using cache · ${cached.rows.length} appearances across ${state.seasons.length} Seasons`));
+        renderHistory(cached.rows, target, modeKey, cached.skipped);
+        return;
+      }
+
+      const token = ++state.historyScanToken;
+      els.scanHistoryBtn.disabled = true;
+      setHistoryStatus(tr(`กำลังสแกน 0 / ${state.seasons.length} Season…`,`Scanning 0 / ${state.seasons.length} Seasons…`), true);
+      const result = await collectBossAppearances(target, modeKey, () => token !== state.historyScanToken, (done, total, hits, skipped) => {
+        setHistoryStatus(tr(`กำลังสแกน ${done} / ${total} Season · พบ ${hits} ครั้ง${skipped ? ` · ข้าม ${skipped}` : ''}`,`Scanning ${done} / ${total} Seasons · ${hits} appearances${skipped ? ` · skipped ${skipped}` : ''}`), true);
+      });
+      if (token !== state.historyScanToken) return;
+      state.historyCache.set(cacheKey, {rows:result.rows, skipped:result.skipped});
+      setHistoryStatus(tr(`สแกนเสร็จ · พบ ${result.rows.length} ครั้งจาก ${result.total} Season${result.skipped ? ` · ข้าม ${result.skipped}` : ''}`,`Scan complete · ${result.rows.length} appearances across ${result.total} Seasons${result.skipped ? ` · skipped ${result.skipped}` : ''}`));
+      renderHistory(result.rows, target, modeKey, result.skipped);
       els.scanHistoryBtn.disabled = false;
+    }
+
+    // ---- 5. Cross-rotation score comparison ----
+    function setCompareStatus(text, loading=false) {
+      if (!els.compareStatus) return;
+      els.compareStatus.classList.toggle('loading', Boolean(loading));
+      els.compareStatusText.textContent = text;
+    }
+
+    function compareSourceKey() {
+      const boss = state.bosses[state.selectedBossIndex];
+      return boss && state.seasonId ? `${state.seasonId}|${state.activeMode}|${boss.zoneId}|${boss.monsterId}` : '';
+    }
+
+    function refreshCompareSource() {
+      if (!els.comparePanel || isShiyuMode()) return;
+      const boss = state.bosses[state.selectedBossIndex];
+      const meta = state.seasons.find(x => x.id === String(state.seasonId));
+      const ready = Boolean(boss && state.seasonId && state.source === 'nanoka' && state.rates.length);
+      els.compareSource.textContent = ready
+        ? `${boss.name} · ${state.activeMode === 'hard' ? t('hardDa') : t('normalDa')} · ${meta ? formatSeasonDateWithPatch(meta) : state.seasonId}`
+        : tr('เลือกบอสและรอบ DA ด้านบนก่อน','Pick a boss and DA season above first');
+      els.compareBtn.disabled = !ready || !state.seasons.length;
+      const key = compareSourceKey();
+      if (state.lastCompare && state.lastCompare.key === key) { renderCompare(state.lastCompare); return; }
+      state.lastCompare = null;
+      els.compareContent.innerHTML = `<div class="history-empty"><strong>${escapeHtml(tr('พร้อมเทียบคะแนน','Ready to compare'))}</strong>${escapeHtml(tr('ใส่ HP Score แล้วกด “เทียบทุกรอบ”','Enter an HP Score and click “Compare all rotations”'))}</div>`;
+      setCompareStatus(ready ? tr('พร้อมเทียบ','Ready') : tr('ยังไม่มีข้อมูลบอส','No boss data yet'));
+    }
+
+    async function runCompare() {
+      if (isShiyuMode()) return;
+      const boss = state.bosses[state.selectedBossIndex];
+      if (!boss || !state.seasonId || !state.rates.length) return;
+      const inputScore = Number(els.compareScore.value);
+      if (!Number.isFinite(inputScore) || inputScore <= 0) {
+        setCompareStatus(tr('ใส่ HP Score ที่มากกว่า 0','Enter an HP Score above 0'));
+        return;
+      }
+      const key = compareSourceKey();
+      const modeKey = state.activeMode;
+      const sourceRates = state.rates;
+      const sourceMaxHp = boss.maxHp;
+      const sourceSeasonId = String(state.seasonId);
+      const source = DAScoreMath.damageFromScore(inputScore, sourceRates, sourceMaxHp);
+
+      const token = ++state.compareScanToken;
+      const cacheKey = historyScanKey(boss, modeKey);
+      let result = state.historyCache.get(cacheKey);
+      if (!result || !result.rows.every(r => Array.isArray(r.rates))) {
+        els.compareBtn.disabled = true;
+        setCompareStatus(tr(`กำลังอ่าน 0 / ${state.seasons.length} รอบ…`,`Reading 0 / ${state.seasons.length} seasons…`), true);
+        result = await collectBossAppearances(boss, modeKey, () => token !== state.compareScanToken, (done, total, hits) => {
+          setCompareStatus(tr(`กำลังอ่าน ${done} / ${total} รอบ · เจอบอสนี้ ${hits} รอบ`,`Reading ${done} / ${total} seasons · ${hits} rotations found`), true);
+        });
+        els.compareBtn.disabled = false;
+        if (token !== state.compareScanToken) return;
+        state.historyCache.set(cacheKey, {rows:result.rows, skipped:result.skipped});
+      }
+      if (key !== compareSourceKey()) return; // boss/season changed while reading
+
+      const rows = result.rows.map(r => {
+        const isSource = r.seasonId === sourceSeasonId;
+        const conv = isSource
+          ? {score:source.score, cap:source.cap, capped:false, overflow:0, partial:source.partial}
+          : DAScoreMath.scoreFromDamage(source.damage, r.rates, r.maxHp);
+        return {...r, isSource, eqScore:conv.score, cap:conv.cap, capped:conv.capped, overflow:conv.overflow, partial:conv.partial};
+      });
+      if (!rows.some(r => r.isSource)) {
+        const meta = state.seasons.find(x => x.id === sourceSeasonId) || {};
+        rows.push({seasonId:sourceSeasonId, start:meta.start, isBeta:Boolean(meta.isBeta), maxHp:sourceMaxHp, isSource:true, eqScore:source.score, cap:source.cap, capped:false, overflow:0, partial:source.partial});
+        rows.sort((a,b)=>(a.start||0)-(b.start||0));
+      }
+      state.lastCompare = {key, boss, modeKey, inputScore, source, sourceMaxHp, rows, skipped:result.skipped};
+      setCompareStatus(tr(`เทียบเสร็จ · ${rows.length} รอบ${result.skipped ? ` · ข้าม ${result.skipped} รอบที่โหลดไม่ได้` : ''}`,`Done · ${rows.length} rotations${result.skipped ? ` · ${result.skipped} seasons failed to load` : ''}`));
+      renderCompare(state.lastCompare);
+    }
+
+    function renderCompare(c) {
+      const table = c.rows.map(r => {
+        const meta = state.seasons.find(x => x.id === r.seasonId) || {start:r.start, id:r.seasonId, isBeta:r.isBeta};
+        const hpDiff = percentDelta(r.maxHp, c.sourceMaxHp);
+        const scoreDiff = r.eqScore - c.source.score;
+        const width = r.cap > 0 ? Math.max(0, Math.min(100, r.eqScore / r.cap * 100)) : 0;
+        let note = '';
+        if (r.isSource) note = tr('รอบที่ใส่คะแนน','Your score');
+        else if (r.capped && r.overflow > 0) note = tr(`ถึง cap ${fmt(r.cap)} · ดาเมจเกิน HP บอส ${fmt(r.overflow / r.maxHp * 100, 1)}%`,`Hits the ${fmt(r.cap)} cap · damage exceeds boss HP by ${fmt(r.overflow / r.maxHp * 100, 1)}%`);
+        else if (r.capped) note = tr(`ถึง cap ${fmt(r.cap)} พอดี`,`Exactly at the ${fmt(r.cap)} cap`);
+        if (r.isBeta) note = `${note ? note + ' · ' : ''}Beta`;
+        // A 60,000 source only proves the boss died, so the real damage may be higher.
+        const approx = r.isSource ? '' : (c.source.score >= c.source.cap && !r.capped ? '≥ ' : (r.partial ? '≈ ' : ''));
+        return `<tr class="${r.isSource ? 'compare-source' : ''}">
+          <td>${escapeHtml(Number.isFinite(r.start) ? formatSeasonDateWithPatch(meta) : '—')}</td>
+          <td>${escapeHtml(r.seasonId)}</td>
+          <td class="hp">${fmt(r.maxHp)}</td>
+          <td>${r.isSource ? '<span class="delta-flat">—</span>' : deltaHtml(hpDiff)}</td>
+          <td class="hp">${approx}${fmt(r.eqScore)}<div class="bar-track compare-bar"><div class="bar-fill" style="width:${width.toFixed(2)}%"></div></div></td>
+          <td>${r.isSource ? '<span class="delta-flat">—</span>' : `<span class="${scoreDiff > 0.5 ? 'delta-down' : scoreDiff < -0.5 ? 'delta-up' : 'delta-flat'}">${scoreDiff > 0 ? '+' : ''}${fmt(scoreDiff)}</span>`}</td>
+          <td>${escapeHtml(note)}</td>
+        </tr>`;
+      }).join('');
+      const overCap = c.source.overCap
+        ? `<div class="note">${escapeHtml(tr(`คะแนนที่ใส่เกิน cap ${fmt(c.source.cap)} เลยใช้ ${fmt(c.source.cap)} แทน (ช่องนี้ต้องเป็น HP Score ไม่รวม Operation Score)`,`The score is above the ${fmt(c.source.cap)} cap, so ${fmt(c.source.cap)} was used (this field is HP Score only, without Operation Score)`))}</div>`
+        : '';
+      const atCap = c.source.score >= c.source.cap
+        ? `<div class="note">${escapeHtml(tr('คะแนนเต็ม cap แปลว่าบอสตาย ดาเมจจริงอาจมากกว่า HP บอส เลยเทียบได้แค่ขั้นต่ำ (≥)','A full-cap score only shows the boss died; real damage may be higher than its HP, so other rotations show a minimum (≥)'))}</div>`
+        : '';
+      els.compareContent.innerHTML = `
+        ${overCap}${atCap}
+        <div class="history-summary three">
+          <div class="history-card"><span>${escapeHtml(tr('คะแนนที่ใส่','Your score'))}</span><strong>${fmt(c.source.score)}</strong></div>
+          <div class="history-card"><span>${escapeHtml(tr('ดาเมจจริง','Real damage'))}</span><strong>${compact(c.source.damage)}</strong></div>
+          <div class="history-card"><span>${escapeHtml(tr('HP บอสที่ทำได้','Boss HP dealt'))}</span><strong>${(c.source.fraction * 100).toFixed(2)}%</strong></div>
+        </div>
+        <div class="history-table-wrap"><table class="history-table">
+          <thead><tr><th>${escapeHtml(t('date'))}</th><th>${escapeHtml(t('season'))}</th><th>${escapeHtml(t('maxHp'))}</th><th>${escapeHtml(tr('HP เทียบรอบนี้','HP vs yours'))}</th><th>${escapeHtml(tr('คะแนนที่เทียบได้','Equivalent score'))}</th><th>${escapeHtml(tr('ต่างจากคะแนนจริง','Difference'))}</th><th>${escapeHtml(tr('หมายเหตุ','Note'))}</th></tr></thead>
+          <tbody>${table}</tbody>
+        </table></div>
+        <div class="history-note">${escapeHtml(tr('คิดจากดาเมจเท่าเดิมกับบอสตัวเดียวกัน (โหมดเดียวกัน) แล้วแปลงเป็นคะแนนด้วย HP curve ของแต่ละรอบ ช่วงคะแนนสูงที่ขึ้นยากจึงถูกนับตามสูตรของเกม ไม่ได้คิดเป็น % HP ตรงๆ ไม่รวมบัฟหรือกลไกที่ต่างกันในแต่ละรอบ','Same damage on the same boss (same mode), converted to score with each rotation’s HP curve, so the harder high-score segments follow the game’s formula instead of a straight % of HP. Buffs and mechanics that differ between rotations are not included.'))}</div>`;
     }
 
     function addTeam(name, score='', time=DEFAULT_TIME) {
@@ -2323,6 +2491,12 @@
       setHistoryStatus(tr('พร้อมสแกนย้อนหลัง','Ready to scan'));
     });
     els.scanHistoryBtn.addEventListener('click',scanBossHistory);
+    els.compareBtn?.addEventListener('click',()=>{ void runCompare(); });
+    els.compareScore?.addEventListener('keydown',(event)=>{ if (event.key==='Enter') void runCompare(); });
+    els.compareScore?.addEventListener('input',()=>{
+      // Rows are already loaded for this boss, so re-converting is instant.
+      if (state.lastCompare && state.lastCompare.key === compareSourceKey()) void runCompare();
+    });
     els.historyContent.addEventListener('click',(event)=>{
       const btn = event.target.closest('[data-history-chart-view]');
       if (!btn) return;
