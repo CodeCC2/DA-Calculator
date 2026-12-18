@@ -32,6 +32,7 @@ A web-based calculator for estimating **actual Damage and DPS from Deadly Assaul
 - Choose a Baseline to compare team performance
 - Responsive UI for Desktop / Mobile / iPad
 - Manual boss HP input as a fallback when automatic data loading is unavailable
+- Team rows, the baseline and the comparison score are saved in the browser and come back after a refresh
 
 ---
 
@@ -174,6 +175,18 @@ Data may include:
 - Historical boss data
 
 Some older seasons may not have complete historical raw-data snapshots, so certain values may be unavailable.
+
+### Data snapshot in this repo
+
+A GitHub Action (`.github/workflows/sync-nanoka.yml`) runs every night at 04:17 UTC+8 and copies the season indexes and season details the site needs from Nanoka into `data/nanoka/`, using the same paths as `static.nanoka.cc`. It can also be run by hand from the Actions tab.
+
+The site reads `data/nanoka/` first and falls back to live Nanoka for any file that isn't there yet. If Nanoka can't be reached, the nightly job writes nothing and does not fail.
+
+To run the sync locally:
+
+```bash
+node scripts/sync-nanoka.mjs
+```
 
 ---
 
