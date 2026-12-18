@@ -116,6 +116,22 @@ Historical data can be viewed using either a Trend graph or Bar Chart.
 
 ---
 
+## Cross-rotation Score Comparison
+
+Pick a boss and the season you scored in, then enter your HP Score.
+
+The calculator converts the score into real damage with that season's HP curve, then converts the same damage back into a score on every other rotation of the same boss (history and Future / Beta), using each rotation's own curve. High-score segments that need more damage are therefore counted by the game's formula, not as a straight % of HP.
+
+If the damage is more than a rotation's boss HP, that row shows the 60,000 cap and how much damage is left over. A full 60,000 source score only proves the boss died, so other rotations show a minimum (≥).
+
+The math lives in `score-math.js`. Run its checks with:
+
+```bash
+node tests/score-math.test.js
+```
+
+---
+
 ## Selectable Buffs
 
 Selectable Buffs are loaded from the selected Deadly Assault room data.

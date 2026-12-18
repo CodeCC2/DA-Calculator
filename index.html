@@ -201,6 +201,11 @@
     .history-field select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(233,255,84,.07)}
     .season-period{min-height:32px;display:flex;align-items:center;padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:#0e1216;color:var(--muted);font-size:10px;white-space:nowrap;font-variant-numeric:tabular-nums}
     .history-panel{margin-top:18px}
+    .compare-toolbar{display:grid;grid-template-columns:minmax(0,1fr) 150px auto;gap:8px;align-items:end;margin:12px 0}
+    .compare-toolbar .season-period{white-space:normal}
+    .history-table tr.compare-source td{background:rgba(233,255,84,.06)}
+    .history-table tr.compare-source td:first-child{box-shadow:inset 2px 0 0 var(--accent)}
+    .compare-bar{height:6px;margin-top:5px;min-width:90px}
     .history-title-wrap h2{margin:0 0 4px;font-size:16px}
     .history-title-wrap p{margin:0;color:var(--muted);font-size:11px;line-height:1.5}
     .history-toolbar{display:grid;grid-template-columns:minmax(180px,1fr) 150px auto;gap:8px;align-items:end;margin:12px 0}
@@ -308,7 +313,7 @@
       .res-grid{grid-template-columns:1fr 1fr}
       .season-picker{grid-template-columns:1fr}
       .season-period{white-space:normal}
-      .history-toolbar{grid-template-columns:1fr}
+      .history-toolbar,.compare-toolbar{grid-template-columns:1fr}
       .history-summary,.history-summary.three{grid-template-columns:1fr 1fr}
       .history-chart{min-height:240px}
     }
@@ -444,8 +449,33 @@
         <div id="historyContent"><div class="history-empty"><strong data-i18n="historyEmptyTitle">พร้อมดู HP inflation</strong><span data-i18n="historyEmptyDesc">ระบบจะค้นทุก DA Season ที่ฐานข้อมูลยังเก็บไว้ จับบอสด้วย Monster ID ก่อน และเมื่อเปิด Season เก่าจะพยายามดึง RES % จาก raw snapshot ตามช่วงเวลานั้นด้วย</span></div></div>
       </div>
     </section>
+
+    <section class="panel history-panel" id="comparePanel">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <div class="history-title-wrap">
+            <h2 data-i18n="compareTitle">5. เทียบคะแนนข้ามรอบ</h2>
+            <p data-i18n="compareDesc">ใส่ HP Score ของบอสและรอบที่เลือกไว้ด้านบน แล้วดูว่าดาเมจเท่าเดิมจะได้กี่คะแนนในรอบอื่น</p>
+          </div>
+        </div>
+        <div class="compare-toolbar">
+          <div class="history-field">
+            <label data-i18n="compareFrom">จากรอบ</label>
+            <div class="season-period" id="compareSource">—</div>
+          </div>
+          <div class="history-field">
+            <label for="compareScore">HP Score</label>
+            <input class="input" id="compareScore" type="number" inputmode="numeric" min="0" step="1" value="50000" />
+          </div>
+          <button class="secondary-btn" id="compareBtn" type="button" data-i18n="compareBtn" disabled>เทียบทุกรอบ</button>
+        </div>
+        <div class="history-status" id="compareStatus"><span class="spinner"></span><span id="compareStatusText">—</span></div>
+        <div id="compareContent"></div>
+      </div>
+    </section>
   </main>
 
+  <script src="score-math.js"></script>
   <script src="app.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ecd83cc772d5499e92d87527992be507"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
