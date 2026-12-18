@@ -2,6 +2,8 @@
     'use strict';
 
     const NANOKA = 'https://static.nanoka.cc';
+    // Nightly copy of Nanoka data kept in this repo by .github/workflows/sync-nanoka.yml.
+    const REPO_NANOKA = 'data/nanoka';
     const NYX_REPO = 'Asyce/Nyx';
     const NYX_RAW_PATH = 'Database/GameData/zzz/live/raw';
     const NYX_BETA_RAW_PATH = 'Database/GameData/zzz/beta/raw';
@@ -309,6 +311,15 @@
       const res = await fetch(url, {cache:'no-store'});
       if (!res.ok) throw new Error(`${res.status} ${res.statusText} — ${url}`);
       return res.json();
+    }
+
+    // Read the repo copy first; use live Nanoka only when the file isn't there.
+    async function nanokaJson(path) {
+      try {
+        return await fetchJson(`${REPO_NANOKA}/${path}`);
+      } catch (repoErr) {
+        return fetchJson(`${NANOKA}/${path}`);
+      }
     }
 
     function parseNanokaTime(value) {
@@ -794,7 +805,7 @@
       let lastErr;
       const kind = type === 'shiyu' ? 'shiyu' : 'boss';
       for (const lang of ['en','zh','ja']) {
-        try { return await fetchJson(`${NANOKA}/zzz/${encodeURIComponent(version)}/${lang}/${kind}/${seasonId}.json`); }
+        try { return await nanokaJson(`zzz/${encodeURIComponent(version)}/${lang}/${kind}/${seasonId}.json`); }
         catch (e) { lastErr = e; }
       }
       throw lastErr || new Error(state.lang === 'th' ? 'ไม่พบรายละเอียด Season' : 'Season detail not found');
@@ -1342,7 +1353,7 @@
       els.refreshBtn.disabled = true;
 
       try {
-        const manifest = await fetchJson(`${NANOKA}/manifest.json`);
+        const manifest = await nanokaJson('manifest.json');
         if (isStale()) return;
 
         const zzz = manifest.zzz || {};
@@ -1351,13 +1362,13 @@
         if (!liveVersion) throw new Error(tr('manifest ไม่มี zzz.live / zzz.latest','manifest has no zzz.live / zzz.latest'));
 
         const indexKind = requestType === 'shiyu' ? 'shiyu' : 'boss';
-        const liveIndex = await fetchJson(`${NANOKA}/zzz/${encodeURIComponent(liveVersion)}/${indexKind}.json`);
+        const liveIndex = await nanokaJson(`zzz/${encodeURIComponent(liveVersion)}/${indexKind}.json`);
         if (isStale()) return;
 
         let betaIndex = null;
         if (betaVersion && betaVersion !== liveVersion) {
           try {
-            betaIndex = await fetchJson(`${NANOKA}/zzz/${encodeURIComponent(betaVersion)}/${indexKind}.json`);
+            betaIndex = await nanokaJson(`zzz/${encodeURIComponent(betaVersion)}/${indexKind}.json`);
           } catch (err) {
             if (!isStale()) console.warn(`Beta ${requestType==='shiyu'?'Shiyu Defense':'Deadly Assault'} index unavailable`, err);
           }
@@ -2292,10 +2303,40 @@
         <input class="input team-score" type="number" inputmode="numeric" min="0" step="1" placeholder="25000" value="${escapeHtml(score)}" aria-label="HP Score">
         <input class="input team-time" type="number" inputmode="decimal" min="0.1" step="0.1" value="${escapeHtml(time)}" aria-label="Time seconds">
         <button class="remove" type="button" title="Remove team">×</button>`;
-      row.querySelector('.remove').addEventListener('click',()=>{ row.remove(); refreshBaselineOptions(); calculate(); });
-      row.querySelectorAll('input').forEach(inp=>inp.addEventListener('input',()=>{refreshBaselineOptions(); calculate();}));
+      row.querySelector('.remove').addEventListener('click',()=>{ row.remove(); refreshBaselineOptions(); calculate(); saveTeams(); });
+      row.querySelectorAll('input').forEach(inp=>inp.addEventListener('input',()=>{refreshBaselineOptions(); calculate(); saveTeams();}));
       els.teams.appendChild(row);
       refreshBaselineOptions();
+    }
+
+    // Keep team rows, the baseline pick and the compare score across refreshes.
+    const TEAMS_STORAGE_KEY = 'zzzDaTeamsV1';
+    function saveTeams() {
+      const rows = [...els.teams.querySelectorAll('.team-row')];
+      const teams = rows.map(row => ({
+        name: row.querySelector('.team-name').value,
+        score: row.querySelector('.team-score').value,
+        time: row.querySelector('.team-time').value,
+      }));
+      const baselineIndex = rows.findIndex(row => row.dataset.teamId === els.baseline.value);
+      try {
+        localStorage.setItem(TEAMS_STORAGE_KEY, JSON.stringify({teams, baselineIndex, compareScore: els.compareScore?.value ?? ''}));
+      } catch (_) {}
+    }
+    function restoreTeams() {
+      let saved = null;
+      try { saved = JSON.parse(localStorage.getItem(TEAMS_STORAGE_KEY) || 'null'); } catch (_) {}
+      const teams = Array.isArray(saved?.teams) ? saved.teams : null;
+      if (!teams) {
+        addTeam('Team A', 25000, DEFAULT_TIME);
+        addTeam('Team B', 30000, DEFAULT_TIME);
+        return;
+      }
+      teams.forEach(team => addTeam(String(team?.name ?? ''), String(team?.score ?? ''), String(team?.time ?? DEFAULT_TIME)));
+      const rows = [...els.teams.querySelectorAll('.team-row')];
+      const baselineRow = rows[Number(saved.baselineIndex)];
+      if (baselineRow) els.baseline.value = baselineRow.dataset.teamId;
+      if (els.compareScore && saved.compareScore !== undefined && saved.compareScore !== '') els.compareScore.value = String(saved.compareScore);
     }
 
     function teamInputs() {
@@ -2452,9 +2493,9 @@
       const btn = event.target.closest('[data-mode]');
       if (btn) activateMode(btn.dataset.mode);
     });
-    els.addTeamBtn.addEventListener('click',()=>addTeam('', '', DEFAULT_TIME));
+    els.addTeamBtn.addEventListener('click',()=>{ addTeam('', '', DEFAULT_TIME); saveTeams(); });
     els.calculateBtn.addEventListener('click',calculate);
-    els.baseline.addEventListener('change',calculate);
+    els.baseline.addEventListener('change',()=>{ calculate(); saveTeams(); });
     els.refreshBtn.addEventListener('click',loadNanoka);
     els.manualBtn.addEventListener('click',useManual);
     els.seasonSelect.addEventListener('change', async()=>{
@@ -2494,6 +2535,7 @@
     els.compareBtn?.addEventListener('click',()=>{ void runCompare(); });
     els.compareScore?.addEventListener('keydown',(event)=>{ if (event.key==='Enter') void runCompare(); });
     els.compareScore?.addEventListener('input',()=>{
+      saveTeams();
       // Rows are already loaded for this boss, so re-converting is instant.
       if (state.lastCompare && state.lastCompare.key === compareSourceKey()) void runCompare();
     });
@@ -2515,7 +2557,6 @@
 
     hydrateOfficialPatchCalendarCache();
     applyStaticTranslations();
-    addTeam('Team A', 25000, DEFAULT_TIME);
-    addTeam('Team B', 30000, DEFAULT_TIME);
+    restoreTeams();
     loadNanoka();
   })();

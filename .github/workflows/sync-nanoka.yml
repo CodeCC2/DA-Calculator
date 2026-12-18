@@ -1,0 +1,44 @@
+name: Sync Nanoka data
+
+on:
+  schedule:
+    - cron: '17 20 * * *' # 04:17 UTC+8 every day
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/sync-nanoka.mjs'
+      - '.github/workflows/sync-nanoka.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-nanoka
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch Nanoka data
+        run: node scripts/sync-nanoka.mjs
+        env:
+          # On a pull request, fail if Nanoka can't be reached so the check shows it.
+          STRICT: ${{ github.event_name == 'pull_request' && '1' || '0' }}
+      - name: Commit changes
+        if: github.event_name != 'pull_request'
+        run: |
+          git add data/nanoka
+          if git diff --cached --quiet; then
+            echo "No data changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Nanoka data snapshot"
+          git push
