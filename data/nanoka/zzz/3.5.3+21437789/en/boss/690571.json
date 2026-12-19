@@ -1,5 +1,5 @@
 {
-  "id": 690561,
+  "id": 690571,
   "name": "Trial",
   "priority": 9,
   "boss_adjust": {
@@ -944,134 +944,60 @@
       "points": 3400
     }
   },
-  "zone_type": 1002,
+  "zone_type": 1001,
   "modes": [
     {
-      "id": 6905621,
-      "zone_type": 1002,
+      "id": 6905711,
+      "zone_type": 1001,
       "zone": {
-        "69056201": {
-          "name": "Rewritten - Sanguine Sweeper",
+        "69057101": {
+          "name": "Newborn Chain - Nameless Kelim",
           "stage_num": 1,
           "monster_level": 70,
           "layer_buff": {
-            "69015604": {
-              "title": "69015604_Title",
-              "desc": "69015604_Description"
-            },
-            "69013304": {
+            "69013005": {
               "title": "",
-              "desc": "·Each time you successfully neutralize the boss's attacks and trigger the boss's special stagger, it grants <color=#FFAF2C>1,000 Performance Points</color>. During the <Term:2000003>Control Skill</Term>, each successful counter against the Boss's attacks grants <color=#FFAF2C>500 Performance Points</color>. Performing a <color=#FFAF2C>Shutdown</color> on the Boss's <color=#FFAF2C>Control Skill</color> grants <color=#FFAF2C>2,000 Performance Points</color>. During the <Term:2000003></Term>, when triggering <color=#FFAF2C>Shutdown</color> via <color=#FFAF2C><Term:2000006></Term></color>, obtain the remaining Performance Points available from the current <color=#FFAF2C>Control Skill</color>. Maximum obtainable Performance Points: 5,000."
+              "desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Armorer><color=#FFAF2C>Armorer</color> specialty."
+            },
+            "69015407": {
+              "title": "",
+              "desc": "69015407_Description"
+            },
+            "69015108": {
+              "title": "",
+              "desc": "· Successfully <color=#FFAF2C>defeating a split clone</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Performing <color=#FFAF2C>Shutdown</color> on a Boss's <color=#FFAF2C>Control Skill</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Successfully <color=#FFAF2C>breaking a Creator Ritual Sword</color> grants <color=#FFAF2C>1500 Performance Points</color>, up to a maximum of 5000 Performance Points."
             }
           },
           "layer_room": {
-            "690562011": {
-              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_ClonedBlackWolf.png",
+            "690571011": {
+              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Transgressor.png",
               "monster_list": {
-                "11803": {
-                  "id": 40003,
-                  "name": "Rewritten - Sanguine Sweeper",
-                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_ClonedBlackWolf.png",
+                "31821": {
+                  "id": 40013,
+                  "name": "Newborn Chain",
+                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Transgressor.png",
                   "element": {
-                    "ice": 0,
-                    "fire": 0,
+                    "ice": -1,
+                    "fire": 1,
                     "electric": 0,
                     "ether": 0,
                     "physical": 0,
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 52569962.279999994,
-                    "attack": 2967.1515151515155,
-                    "defence": 476.40000000000003,
-                    "stun": 17876.45,
-                    "attribute_infliction": 10.0
-                  }
-                }
-              },
-              "monster_weakness": {},
-              "monster_resistance": {},
-              "waves_num": 1
-            }
-          },
-          "goal_type": 2,
-          "s_rank_goal": 30000,
-          "a_rank_goal": 20000,
-          "b_rank_goal": 10000,
-          "selectable_buff": {
-            "69015601": {
-              "title": "69015601_Title",
-              "desc": "69015601_Description"
-            },
-            "69015602": {
-              "title": "69015602_Title",
-              "desc": "69015602_Description"
-            },
-            "69015603": {
-              "title": "69015603_Title",
-              "desc": "69015603_Description"
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": 6905611,
-      "zone_type": 1001,
-      "zone": {
-        "69056101": {
-          "name": "Wandering Hunter",
-          "stage_num": 1,
-          "monster_level": 70,
-          "layer_buff": {
-            "69013002": {
-              "title": "",
-              "desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Rupture><color=#FFAF2C>Rupture</color> specialty."
-            },
-            "69012302": {
-              "title": "",
-              "desc": "· Wandering Hunter's Base DEF increases by 40% in Miasmic Field; when an Agent hits Wandering Hunter with <color=#FFAF2C>Assist Follow-Up or Dodge Counter</color>, 1 stack of <color=#FFFFFF>Wavering</color> is applied. <color=#FFFFFF>Wavering</color> can stack up to 5 times and lasts 15 seconds. Repeated triggers reset the duration.\n· When an Agent's attacks hit Wandering Hunter, for each stack of Wavering, the Agent's Sheer DMG is <color=#FFAF2C>increased by 7%</color>."
-            },
-            "69012303": {
-              "title": "",
-              "desc": "· During the hide-and-seek phase, using <color=#FFAF2C>Perception Technique</color> to break <color=#FFAF2C>Drowned Ideal Lucia's true form</color> will grant <color=#FFAF2C>3,000 Performance Points</color>; Exposing his true form and activating <color=#FFAF2C>Defensive Assist or Assist Follow-Up</color> against Wandering Hunter will grant <color=#FFAF2C>2,000 Performance Points</color>, up to a maximum of 5,000 points."
-            },
-            "69012102": {
-              "title": "",
-              "desc": ""
-            }
-          },
-          "layer_room": {
-            "690561011": {
-              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_WanderingHunter.png",
-              "monster_list": {
-                "11842": {
-                  "id": 30041,
-                  "name": "Wandering Hunter",
-                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_WanderingHunter.png",
-                  "element": {
-                    "ice": 1,
-                    "fire": 1,
-                    "electric": 0,
-                    "ether": 0,
-                    "physical": -1,
-                    "wind": 0
-                  },
-                  "stats": {
-                    "hp": 20467615.432499997,
-                    "attack": 3286.6909090909094,
-                    "defence": 1588.0,
-                    "stun": 16283.150000000001,
+                    "hp": 40958463.779999994,
+                    "attack": 3925.769696969697,
+                    "defence": 952.8000000000001,
+                    "stun": 19006.8,
                     "attribute_infliction": 10.0
                   }
                 }
               },
               "monster_weakness": {
-                "201": "Fire",
-                "202": "Ice"
+                "201": "Fire"
               },
               "monster_resistance": {
-                "200": "Physical"
+                "202": "Ice"
               },
               "waves_num": 1
             }
@@ -1081,21 +1007,21 @@
           "a_rank_goal": 14000,
           "b_rank_goal": 6000,
           "selectable_buff": {
-            "69015601": {
-              "title": "69015601_Title",
-              "desc": "69015601_Description"
+            "69015201": {
+              "title": "Pierce",
+              "desc": "· <color=#FFFFFF>Armorer</color> specialty Agents gain <color=#2BAD00>25%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>25%</color> Sharp DMG. After an attack hits an enemy, it increases their Stun DMG Multiplier by <color=#2BAD00>15%</color> for 10s. Repeated triggers reset the duration, and this effect cannot stack.\n· When an Agent triggers <color=#FFFFFF>Maim</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
             },
-            "69015602": {
-              "title": "69015602_Title",
-              "desc": "69015602_Description"
+            "69015408": {
+              "title": "69015408_Title",
+              "desc": "69015408_Description"
             },
-            "69015603": {
-              "title": "69015603_Title",
-              "desc": "69015603_Description"
+            "69015203": {
+              "title": "Reverse Surge",
+              "desc": "· When 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents are in the squad, the whole squad's ATK <color=#2BAD00>increases by 10%/20%</color> respectively.\n· When an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad restores <color=#2BAD00>10 Energy</color>. This effect can trigger once every 15s."
             }
           }
         },
-        "69056102": {
+        "69057102": {
           "name": "Kusarikku",
           "stage_num": 2,
           "monster_level": 70,
@@ -1114,7 +1040,7 @@
             }
           },
           "layer_room": {
-            "690561021": {
+            "690571021": {
               "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Larval.png",
               "monster_list": {
                 "31711": {
@@ -1130,7 +1056,7 @@
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 33958388.97,
+                    "hp": 30871262.7,
                     "attack": 3286.6909090909094,
                     "defence": 952.8000000000001,
                     "stun": 18933.95,
@@ -1153,22 +1079,22 @@
           "a_rank_goal": 14000,
           "b_rank_goal": 6000,
           "selectable_buff": {
-            "69015601": {
-              "title": "69015601_Title",
-              "desc": "69015601_Description"
+            "69015301": {
+              "title": "Peak",
+              "desc": "· When a <color=#FFFFFF>Defense</color> specialty Agent is in the squad, the whole squad's DEF <color=#2BAD00>increases by 15%</color>, and attacks ignore <color=#2BAD00>10%</color> of enemy <color=#FF5521>Fire DMG RES</color> on hit. This effect cannot stack.\n· After an <color=#FFFFFF>Armorer</color> specialty Agent triggers a critical hit, they restore <color=#2BAD00>300 Decibels</color>, and their Sharp DMG <color=#2BAD00>increases by 15%</color> for 15s. Repeated triggers reset the duration. The Decibel recovery effect can trigger once every 15s."
             },
-            "69015602": {
-              "title": "69015602_Title",
-              "desc": "69015602_Description"
+            "69015302": {
+              "title": "Ionize",
+              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents deal <color=#2BAD00>10% more</color> Attribute Anomaly DMG and <color=#2BAD00>30% more</color> <color=#FFFFFF>Disorder</color> DMG.\n· When an Agent inflicts <color=#2EB6FF>Electric Anomaly</color> on an enemy, the enemy's DEF <color=#2BAD00>reduces by 25%</color> and All-Attribute DMG RES <color=#2BAD00>reduces by 10%</color> for 15s. Repeated triggers reset the duration."
             },
-            "69015603": {
-              "title": "69015603_Title",
-              "desc": "69015603_Description"
+            "69015303": {
+              "title": "Flame Bloom",
+              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents' <color=#FF5521>Fire</color> and <color=#FE437E>Ether</color> Anomaly Buildup Rates <color=#2BAD00>increase by 15%</color>.\n· When an Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, the whole squad <color=#2BAD00>restores 20 Energy</color>, and their Attribute Anomaly DMG <color=#2BAD00>increases by 15%</color> for 20s. This effect can trigger once every 20s."
             }
           }
         },
-        "69056103": {
-          "name": "Phaethon of the Scorched Horizon",
+        "69057103": {
+          "name": "Girtablullu",
           "stage_num": 3,
           "monster_level": 70,
           "layer_buff": {
@@ -1176,47 +1102,44 @@
               "title": "",
               "desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>Anomaly</color> specialty."
             },
-            "69013601": {
-              "title": "",
-              "desc": "· After Scorched Horizon activates Gale Scorcher, they gain 5 stacks of <color=#FFFFFF>Into Flames</color>. Each stack of <color=#FFFFFF>Into Flames</color> <color=#FFAF2C>increases DMG dealt by 10%</color> and <color=#FFAF2C>reduces CRIT DMG taken by 25%</color>. With <color=#FFFFFF>Into Flames</color> stacks, every time Scorched Horizon is inflicted with an <color=#FFAF2C>Anomaly</color>, one stack of <color=#FFFFFF>Into Flames</color> is lost, and subsequent Abloom DMG taken <color=#FFAF2C>increases by 10%</color> for 15s (max 3 stacks). Repeated triggers reset the duration."
+            "69013903": {
+              "title": "69013903_Title",
+              "desc": "· Whenever an Agent inflicts an Anomaly on the Boss, they apply 1 stack of Shadow to it. Each stack of Shadow increases the Boss's <color=#2BAD00>Anomaly DMG taken by 7.5%</color> and additionally increases its Vortex DMG taken <color=#2BAD00>by 5%</color> for <color=#2BAD00>10s</color>. Shadow can stack up to <color=#2BAD00>3 times</color>. The duration of each stack is calculated separately. During <Term:2000001>Corruptive Barrier</Term>, applying Shadow to the Boss additionally reduces the <color=#FFAF2C>Corruptive Barrier</color> by <color=#2BAD00>20% of its max value</color> and accumulates <color=#2BAD00>15% Daze</color> (cannot be repeatedly triggered within 15s). When the <color=#FFAF2C>Corruptive Barrier</color> is broken, the Boss immediately gains max stacks of Shadow. When the Boss is Stunned, all Shadow stacks are removed and an equal number of Laceration stacks are applied. Each stack of Laceration reduces the Boss's <color=#2BAD00>Anomaly Buildup RES by 5%</color> and increases its <color=#2BAD00>Stun DMG Multiplier by 10%</color>. When the Boss's Stunned state ends, all Laceration stacks are removed."
             },
-            "69013602": {
-              "title": "",
-              "desc": "· When Scorched Horizon is in <color=#FFFFFF>Gale Scorcher</color> state, Impairing them grants <color=#FFAF2C>1,250 Performance Points</color>. <color=#FFAF2C>Striking down Scorched Horizon when they're attacking in mid-air</color> grants <color=#FFAF2C>1,500 Performance Points</color>. Performing a <color=#FFAF2C>Shutdown</color> against Scorched Horizon's <Term:2000003>Control Skill</Term> grants <color=#FFAF2C>2,000 Performance Points</color>. Max 5,000 Performance Points."
+            "69013904": {
+              "title": "69013904_Title",
+              "desc": "· Each successful parry against Girtablullu's consecutive downward smashes after it activates Corruptive Barrier grants <color=#FFAF2C>1,000 Performance Points</color>. Successfully triggering a <Term:2000004>Chain Parry</Term> against the final slam grants an additional <color=#FFAF2C>1,000 Performance Points</color>. <color=#FFAF2C>Successfully breaking the Corruptive Barrier</color> grants <color=#FFAF2C>1,500 Performance Points</color>. Maximum obtainable Performance Points: 5,000."
             }
           },
           "layer_room": {
-            "690561031": {
-              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Mutant.png",
+            "690571031": {
+              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Girtablu.png",
               "monster_list": {
-                "31431": {
-                  "id": 40005,
-                  "name": "Phaethon of the Scorched Horizon",
-                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Mutant.png",
+                "31661": {
+                  "id": 40006,
+                  "name": "Girtablullu",
+                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Girtablu.png",
                   "element": {
-                    "ice": 1,
+                    "ice": 0,
                     "fire": 0,
                     "electric": 0,
                     "ether": 0,
-                    "physical": -1,
+                    "physical": 0,
                     "wind": 1
                   },
                   "stats": {
-                    "hp": 27849074.535,
-                    "attack": 2967.1515151515155,
+                    "hp": 23061184.83,
+                    "attack": 3286.6909090909094,
                     "defence": 952.8000000000001,
-                    "stun": 19540.25,
+                    "stun": 21037.2,
                     "attribute_infliction": 10.0
                   }
                 }
               },
               "monster_weakness": {
-                "202": "Ice",
                 "204": "Wind"
               },
-              "monster_resistance": {
-                "200": "Physical"
-              },
+              "monster_resistance": {},
               "waves_num": 1
             }
           },
@@ -1225,17 +1148,17 @@
           "a_rank_goal": 14000,
           "b_rank_goal": 6000,
           "selectable_buff": {
-            "69015601": {
-              "title": "69015601_Title",
-              "desc": "69015601_Description"
+            "69015201": {
+              "title": "Pierce",
+              "desc": "· <color=#FFFFFF>Armorer</color> specialty Agents gain <color=#2BAD00>25%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>25%</color> Sharp DMG. After an attack hits an enemy, it increases their Stun DMG Multiplier by <color=#2BAD00>15%</color> for 10s. Repeated triggers reset the duration, and this effect cannot stack.\n· When an Agent triggers <color=#FFFFFF>Maim</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
             },
-            "69015602": {
-              "title": "69015602_Title",
-              "desc": "69015602_Description"
+            "69015408": {
+              "title": "69015408_Title",
+              "desc": "69015408_Description"
             },
-            "69015603": {
-              "title": "69015603_Title",
-              "desc": "69015603_Description"
+            "69015203": {
+              "title": "Reverse Surge",
+              "desc": "· When 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents are in the squad, the whole squad's ATK <color=#2BAD00>increases by 10%/20%</color> respectively.\n· When an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad restores <color=#2BAD00>10 Energy</color>. This effect can trigger once every 15s."
             }
           }
         }

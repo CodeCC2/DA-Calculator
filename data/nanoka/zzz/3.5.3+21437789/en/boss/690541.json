@@ -1,5 +1,5 @@
 {
-  "id": 690551,
+  "id": 690541,
   "name": "Trial",
   "priority": 9,
   "boss_adjust": {
@@ -947,10 +947,10 @@
   "zone_type": 1002,
   "modes": [
     {
-      "id": 6905521,
+      "id": 6905421,
       "zone_type": 1002,
       "zone": {
-        "69055201": {
+        "69054201": {
           "name": "OfficialName_Monster_HollowHeretics",
           "stage_num": 1,
           "monster_level": 70,
@@ -969,20 +969,20 @@
             }
           },
           "layer_room": {
-            "690552011": {
+            "690542011": {
               "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_HollowHeretics.png",
               "monster_list": {
                 "31737": {
-                  "id": 40012,
-                  "name": "Etheric Other - Truvia",
-                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowVenger.png",
+                  "id": 40021,
+                  "name": "BriefName_Monster_HollowHeretics",
+                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowHeretics.png",
                   "element": {
                     "ice": 0,
                     "fire": 0,
                     "electric": 0,
                     "ether": 0,
                     "physical": 0,
-                    "wind": 1
+                    "wind": 0
                   },
                   "stats": {
                     "hp": 33633921.6,
@@ -1005,27 +1005,27 @@
           "a_rank_goal": 20000,
           "b_rank_goal": 10000,
           "selectable_buff": {
-            "69015501": {
-              "title": "69015501_Title",
-              "desc": "69015501_Description"
+            "69015401": {
+              "title": "69015401_Title",
+              "desc": "69015401_Description"
             },
-            "69015502": {
-              "title": "69015502_Title",
-              "desc": "69015502_Description"
+            "69015402": {
+              "title": "69015402_Title",
+              "desc": "69015402_Description"
             },
-            "69015503": {
-              "title": "69015503_Title",
-              "desc": "69015503_Description"
+            "69015403": {
+              "title": "69015403_Title",
+              "desc": "69015403_Description"
             }
           }
         }
       }
     },
     {
-      "id": 6905511,
+      "id": 6905411,
       "zone_type": 1001,
       "zone": {
-        "69055101": {
+        "69054101": {
           "name": "The Defiler",
           "stage_num": 1,
           "monster_level": 70,
@@ -1036,7 +1036,7 @@
             },
             "69011902": {
               "title": "",
-              "desc": "· When an Agent hits The Defiler with Defensive Assist, the whole squad gains 1 stack of <color=#FFFFFF>Adjudication</color>; when an Agent knocks down The Defiler attacking in mid-air, the whole squad gains 4 stacks of <color=#FFFFFF>Adjudication</color>. Adjudication can stack up to 6 times and lasts for 30 seconds. Repeated triggers reset the duration.\n· For each stack of <color=#FFFFFF>Adjudication</color>, the Agent's CRIT DMG <color=#2BAD00>increases by 5%</color>, Physical DMG <color=#2BAD00>increases by 5%</color>, and Electric DMG <color=#2BAD00>increases by 5%</color>.\n· The Defiler receives 25% less Attribute Anomaly DMG."
+              "desc": "· When an Agent hits The Defiler with Defensive Assist, the whole squad gains 1 stack of <color=#FFFFFF>Adjudication</color>; when an Agent knocks down The Defiler attacking in mid-air, the whole squad gains 4 stacks of <color=#FFFFFF>Adjudication</color>. Adjudication can stack up to 6 times and lasts for 30 seconds. Repeated triggers reset the duration.\n· For each stack of <color=#FFFFFF>Adjudication</color>, the Agent's CRIT DMG <color=#2BAD00>increases by 7%</color>, Physical DMG <color=#2BAD00>increases by 7%</color>, and Electric DMG <color=#2BAD00>increases by 7%</color>.\n· The Defiler receives 25% less Attribute Anomaly DMG."
             },
             "69011903": {
               "title": "",
@@ -1048,7 +1048,7 @@
             }
           },
           "layer_room": {
-            "690551011": {
+            "690541011": {
               "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_IsoldetheDefiler.png",
               "monster_list": {
                 "31142": {
@@ -1064,7 +1064,7 @@
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 24277776.3,
+                    "hp": 21849998.67,
                     "attack": 2967.1515151515155,
                     "defence": 952.8000000000001,
                     "stun": 19977.350000000002,
@@ -1087,23 +1087,95 @@
           "a_rank_goal": 14000,
           "b_rank_goal": 6000,
           "selectable_buff": {
-            "69015501": {
-              "title": "69015501_Title",
-              "desc": "69015501_Description"
+            "69015401": {
+              "title": "69015401_Title",
+              "desc": "69015401_Description"
             },
-            "69015502": {
-              "title": "69015502_Title",
-              "desc": "69015502_Description"
+            "69015402": {
+              "title": "69015402_Title",
+              "desc": "69015402_Description"
             },
-            "69015503": {
-              "title": "69015503_Title",
-              "desc": "69015503_Description"
+            "69015403": {
+              "title": "69015403_Title",
+              "desc": "69015403_Description"
             }
           }
         },
-        "69055102": {
-          "name": "Girtablullu - Stagnant Aberrant",
+        "69054102": {
+          "name": "Kusarikku",
           "stage_num": 2,
+          "monster_level": 70,
+          "layer_buff": {
+            "69013005": {
+              "title": "",
+              "desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Armorer><color=#FFAF2C>Armorer</color> specialty."
+            },
+            "69015304": {
+              "title": "",
+              "desc": "· Attribute Anomaly DMG taken by Kusarikku is <color=#FFAF2C>reduced by 40%</color>.\n· When an Agent successfully uses a Defensive Assist against Kusarikku's <Term:2000005></Term>, applies 1 stack of Exposed to Kusarikku. When Kusarikku becomes Stunned, applies 2 stacks of Exposed. Each stack of Exposed increases the <color=#FFAF2C>Laceration DMG Kusarikku receives by 15%</color>. Exposed can stack up to 4 times and lasts <color=#FFAF2C>40</color>s. Repeated triggers reset the duration."
+            },
+            "69014507": {
+              "title": "",
+              "desc": "· After Kusarikku activates Corruptive Barrier, use <color=#FFFFFF>Defensive Assist</color> to counter Kusarikku's <Term:2000005></Term> and leave it Impaired to gain <color=#FFAF2C>1000 Performance Points</color>; successfully countering a <Term:2000005></Term> with <color=#FFFFFF>Defensive Assist</color> grants <color=#FFAF2C>700 Performance Points</color>; executing a <color=#FFAF2C>Shutdown</color> on Kusarikku's <Term:2000003></Term> grants <color=#FFAF2C>2000 Performance Points</color>. A maximum of 5000 Performance Points can be obtained."
+            }
+          },
+          "layer_room": {
+            "690541021": {
+              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Larval.png",
+              "monster_list": {
+                "31711": {
+                  "id": 40010,
+                  "name": "Kusarikku",
+                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Larval.png",
+                  "element": {
+                    "ice": -1,
+                    "fire": 1,
+                    "electric": 1,
+                    "ether": 0,
+                    "physical": 0,
+                    "wind": 0
+                  },
+                  "stats": {
+                    "hp": 33958388.97,
+                    "attack": 3286.6909090909094,
+                    "defence": 952.8000000000001,
+                    "stun": 18933.95,
+                    "attribute_infliction": 10.0
+                  }
+                }
+              },
+              "monster_weakness": {
+                "201": "Fire",
+                "203": "Electric"
+              },
+              "monster_resistance": {
+                "202": "Ice"
+              },
+              "waves_num": 1
+            }
+          },
+          "goal_type": 2,
+          "s_rank_goal": 20000,
+          "a_rank_goal": 14000,
+          "b_rank_goal": 6000,
+          "selectable_buff": {
+            "69015401": {
+              "title": "69015401_Title",
+              "desc": "69015401_Description"
+            },
+            "69015402": {
+              "title": "69015402_Title",
+              "desc": "69015402_Description"
+            },
+            "69015403": {
+              "title": "69015403_Title",
+              "desc": "69015403_Description"
+            }
+          }
+        },
+        "69054103": {
+          "name": "Girtablullu - Stagnant Aberrant",
+          "stage_num": 3,
           "monster_level": 70,
           "layer_buff": {
             "69013003": {
@@ -1120,7 +1192,7 @@
             }
           },
           "layer_room": {
-            "690551021": {
+            "690541031": {
               "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_GirReborn.png",
               "monster_list": {
                 "31674": {
@@ -1136,7 +1208,7 @@
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 29331840.330000002,
+                    "hp": 27075544.919999998,
                     "attack": 3286.6909090909094,
                     "defence": 952.8000000000001,
                     "stun": 23276.75,
@@ -1154,84 +1226,17 @@
           "a_rank_goal": 14000,
           "b_rank_goal": 6000,
           "selectable_buff": {
-            "69015501": {
-              "title": "69015501_Title",
-              "desc": "69015501_Description"
+            "69015401": {
+              "title": "69015401_Title",
+              "desc": "69015401_Description"
             },
-            "69015502": {
-              "title": "69015502_Title",
-              "desc": "69015502_Description"
+            "69015402": {
+              "title": "69015402_Title",
+              "desc": "69015402_Description"
             },
-            "69015503": {
-              "title": "69015503_Title",
-              "desc": "69015503_Description"
-            }
-          }
-        },
-        "69055103": {
-          "name": "Notorious - Pompey",
-          "stage_num": 3,
-          "monster_level": 70,
-          "layer_buff": {
-            "69014104": {
-              "title": "69014104_Title",
-              "desc": "69014104_Description"
-            },
-            "69010802": {
-              "title": "",
-              "desc": "· Successfully <color=#FFAF2C>triggering a Perfect Assist</color> grants <color=#FFAF2C>350 Performance Points</color>. A maximum of 5,000 Performance Points can be obtained."
-            }
-          },
-          "layer_room": {
-            "690551031": {
-              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_NotoriousPompey.png",
-              "monster_list": {
-                "11881": {
-                  "id": 300211,
-                  "name": "Notorious - Pompey",
-                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_NotoriousPompey.png",
-                  "element": {
-                    "ice": 0,
-                    "fire": 1,
-                    "electric": -1,
-                    "ether": 0,
-                    "physical": 0,
-                    "wind": 0
-                  },
-                  "stats": {
-                    "hp": 22099882.679999996,
-                    "attack": 3948.5939393939398,
-                    "defence": 952.8000000000001,
-                    "stun": 16647.4,
-                    "attribute_infliction": 10.0
-                  }
-                }
-              },
-              "monster_weakness": {
-                "201": "Fire"
-              },
-              "monster_resistance": {
-                "203": "Electric"
-              },
-              "waves_num": 1
-            }
-          },
-          "goal_type": 2,
-          "s_rank_goal": 20000,
-          "a_rank_goal": 14000,
-          "b_rank_goal": 6000,
-          "selectable_buff": {
-            "69015501": {
-              "title": "69015501_Title",
-              "desc": "69015501_Description"
-            },
-            "69015502": {
-              "title": "69015502_Title",
-              "desc": "69015502_Description"
-            },
-            "69015503": {
-              "title": "69015503_Title",
-              "desc": "69015503_Description"
+            "69015403": {
+              "title": "69015403_Title",
+              "desc": "69015403_Description"
             }
           }
         }
