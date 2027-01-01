@@ -9,8 +9,8 @@
       "monster_level": 50,
       "layer_buff": {
         "62001661": {
-          "title": "62001661_Title",
-          "desc": "62001661_Description"
+          "title": "TBD",
+          "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent launches <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the whole squad's CRIT DMG increases by 60% for 30s. Repeated triggers reset the duration.\n· When an <color=#FFFFFF>Attack</color> specialty Agent  hits an enemy, the attack ignores 20% of the enemy's DEF and 15% of their All-Attribute DMG RES."
         }
       },
       "child": [],
@@ -254,8 +254,8 @@
       "monster_level": 55,
       "layer_buff": {
         "62001661": {
-          "title": "62001661_Title",
-          "desc": "62001661_Description"
+          "title": "TBD",
+          "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent launches <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the whole squad's CRIT DMG increases by 60% for 30s. Repeated triggers reset the duration.\n· When an <color=#FFFFFF>Attack</color> specialty Agent  hits an enemy, the attack ignores 20% of the enemy's DEF and 15% of their All-Attribute DMG RES."
         }
       },
       "child": [],
@@ -478,8 +478,8 @@
       "monster_level": 60,
       "layer_buff": {
         "62001661": {
-          "title": "62001661_Title",
-          "desc": "62001661_Description"
+          "title": "TBD",
+          "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent launches <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the whole squad's CRIT DMG increases by 60% for 30s. Repeated triggers reset the duration.\n· When an <color=#FFFFFF>Attack</color> specialty Agent  hits an enemy, the attack ignores 20% of the enemy's DEF and 15% of their All-Attribute DMG RES."
         }
       },
       "child": [],
@@ -721,8 +721,8 @@
       "monster_level": 65,
       "layer_buff": {
         "62001661": {
-          "title": "62001661_Title",
-          "desc": "62001661_Description"
+          "title": "TBD",
+          "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent launches <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the whole squad's CRIT DMG increases by 60% for 30s. Repeated triggers reset the duration.\n· When an <color=#FFFFFF>Attack</color> specialty Agent  hits an enemy, the attack ignores 20% of the enemy's DEF and 15% of their All-Attribute DMG RES."
         }
       },
       "child": [],
@@ -866,16 +866,16 @@
       "monster_level": 0,
       "layer_buff": {
         "62001661": {
-          "title": "62001661_Title",
-          "desc": "62001661_Description"
+          "title": "TBD",
+          "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent launches <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the whole squad's CRIT DMG increases by 60% for 30s. Repeated triggers reset the duration.\n· When an <color=#FFFFFF>Attack</color> specialty Agent  hits an enemy, the attack ignores 20% of the enemy's DEF and 15% of their All-Attribute DMG RES."
         },
         "62001662": {
-          "title": "62001662_Title",
-          "desc": "62001662_Description"
+          "title": "TBD",
+          "desc": "· Agent DEF increases by 20%, and their <color=#FF5521>Fire DMG</color> increases by 30%.\n· <color=#FFFFFF>Stun</color> or <color=#FFFFFF>Armorer</color> specialty Agents inflict 15% more Daze."
         },
         "62001663": {
-          "title": "62001663_Title",
-          "desc": "62001663_Description"
+          "title": "TBD",
+          "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents gain 10% increased <color=#2EB6FF>Electric Anomaly Buildup Rate</color> and deal 25% increased <color=#FFFFFF>Disorder</color> DMG.\n· After an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad gains 50 Anomaly Proficiency for 15s. Repeated triggers reset the duration."
         }
       },
       "child": [
@@ -896,8 +896,8 @@
       "monster_level": 70,
       "layer_buff": {
         "62001661": {
-          "title": "62001661_Title",
-          "desc": "62001661_Description"
+          "title": "TBD",
+          "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent launches <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the whole squad's CRIT DMG increases by 60% for 30s. Repeated triggers reset the duration.\n· When an <color=#FFFFFF>Attack</color> specialty Agent  hits an enemy, the attack ignores 20% of the enemy's DEF and 15% of their All-Attribute DMG RES."
         },
         "62001001": {
           "title": "",
@@ -996,8 +996,8 @@
       "monster_level": 70,
       "layer_buff": {
         "62001662": {
-          "title": "62001662_Title",
-          "desc": "62001662_Description"
+          "title": "TBD",
+          "desc": "· Agent DEF increases by 20%, and their <color=#FF5521>Fire DMG</color> increases by 30%.\n· <color=#FFFFFF>Stun</color> or <color=#FFFFFF>Armorer</color> specialty Agents inflict 15% more Daze."
         },
         "62001001": {
           "title": "",
@@ -1095,8 +1095,8 @@
       "monster_level": 70,
       "layer_buff": {
         "62001663": {
-          "title": "62001663_Title",
-          "desc": "62001663_Description"
+          "title": "TBD",
+          "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents gain 10% increased <color=#2EB6FF>Electric Anomaly Buildup Rate</color> and deal 25% increased <color=#FFFFFF>Disorder</color> DMG.\n· After an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad gains 50 Anomaly Proficiency for 15s. Repeated triggers reset the duration."
         },
         "62001001": {
           "title": "",

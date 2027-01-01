@@ -9,8 +9,8 @@
       "monster_level": 50,
       "layer_buff": {
         "62001681": {
-          "title": "62001681_Title",
-          "desc": "62001681_Description"
+          "title": "TBD",
+          "desc": "· Agent Max HP increases by 20%. When they hit enemies, the attack ignores 20% of the enemy's <color=#98EFF0>Ice DMG RES</color> and <color=#FE437E>Ether DMG RES</color>. After an enemy becomes stunned, they recover from the Stun 25% slower for 20s. Repeated triggers reset the duration.\n· <color=#FFFFFF>Rupture</color> specialty Agents' CRIT DMG increases by 20% and their <color=#FFFFFF>Ultimate</color> DMG increases by 30%."
         }
       },
       "child": [],
@@ -211,8 +211,8 @@
       "monster_level": 55,
       "layer_buff": {
         "62001681": {
-          "title": "62001681_Title",
-          "desc": "62001681_Description"
+          "title": "TBD",
+          "desc": "· Agent Max HP increases by 20%. When they hit enemies, the attack ignores 20% of the enemy's <color=#98EFF0>Ice DMG RES</color> and <color=#FE437E>Ether DMG RES</color>. After an enemy becomes stunned, they recover from the Stun 25% slower for 20s. Repeated triggers reset the duration.\n· <color=#FFFFFF>Rupture</color> specialty Agents' CRIT DMG increases by 20% and their <color=#FFFFFF>Ultimate</color> DMG increases by 30%."
         }
       },
       "child": [],
@@ -454,8 +454,8 @@
       "monster_level": 60,
       "layer_buff": {
         "62001681": {
-          "title": "62001681_Title",
-          "desc": "62001681_Description"
+          "title": "TBD",
+          "desc": "· Agent Max HP increases by 20%. When they hit enemies, the attack ignores 20% of the enemy's <color=#98EFF0>Ice DMG RES</color> and <color=#FE437E>Ether DMG RES</color>. After an enemy becomes stunned, they recover from the Stun 25% slower for 20s. Repeated triggers reset the duration.\n· <color=#FFFFFF>Rupture</color> specialty Agents' CRIT DMG increases by 20% and their <color=#FFFFFF>Ultimate</color> DMG increases by 30%."
         }
       },
       "child": [],
@@ -657,8 +657,8 @@
       "monster_level": 65,
       "layer_buff": {
         "62001681": {
-          "title": "62001681_Title",
-          "desc": "62001681_Description"
+          "title": "TBD",
+          "desc": "· Agent Max HP increases by 20%. When they hit enemies, the attack ignores 20% of the enemy's <color=#98EFF0>Ice DMG RES</color> and <color=#FE437E>Ether DMG RES</color>. After an enemy becomes stunned, they recover from the Stun 25% slower for 20s. Repeated triggers reset the duration.\n· <color=#FFFFFF>Rupture</color> specialty Agents' CRIT DMG increases by 20% and their <color=#FFFFFF>Ultimate</color> DMG increases by 30%."
         }
       },
       "child": [],
@@ -762,16 +762,16 @@
       "monster_level": 0,
       "layer_buff": {
         "62001681": {
-          "title": "62001681_Title",
-          "desc": "62001681_Description"
+          "title": "TBD",
+          "desc": "· Agent Max HP increases by 20%. When they hit enemies, the attack ignores 20% of the enemy's <color=#98EFF0>Ice DMG RES</color> and <color=#FE437E>Ether DMG RES</color>. After an enemy becomes stunned, they recover from the Stun 25% slower for 20s. Repeated triggers reset the duration.\n· <color=#FFFFFF>Rupture</color> specialty Agents' CRIT DMG increases by 20% and their <color=#FFFFFF>Ultimate</color> DMG increases by 30%."
         },
         "62001682": {
-          "title": "62001682_Title",
-          "desc": "62001682_Description"
+          "title": "TBD",
+          "desc": "· Agent DEF increases by 20%, and their <color=#FF5521>Fire DMG</color> increases by 30%.\n· When an <color=#FFFFFF>Armorer</color> specialty Agent hits an enemy, the attack ignores 15% of the enemy's <color=#FF5521>Fire DMG RES</color>. After <color=#FFFFFF>Defensive Assist</color> hits an enemy, it builds up 5% Daze on the target."
         },
         "62001683": {
-          "title": "62001683_Title",
-          "desc": "62001683_Description"
+          "title": "TBD",
+          "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent launches <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the whole squad's CRIT DMG increases by 50% for 15s. Repeated triggers reset the duration.\n· After an <color=#FFFFFF>Attack</color> specialty Agent  hits an enemy and triggers a CRIT, <color=#A6C5FD>Wind DMG</color> and <color=#F0D12B>Physical DMG</color> dealt increase by 25% for 5s. Repeated triggers reset the duration."
         }
       },
       "child": [
@@ -792,8 +792,8 @@
       "monster_level": 70,
       "layer_buff": {
         "62001681": {
-          "title": "62001681_Title",
-          "desc": "62001681_Description"
+          "title": "TBD",
+          "desc": "· Agent Max HP increases by 20%. When they hit enemies, the attack ignores 20% of the enemy's <color=#98EFF0>Ice DMG RES</color> and <color=#FE437E>Ether DMG RES</color>. After an enemy becomes stunned, they recover from the Stun 25% slower for 20s. Repeated triggers reset the duration.\n· <color=#FFFFFF>Rupture</color> specialty Agents' CRIT DMG increases by 20% and their <color=#FFFFFF>Ultimate</color> DMG increases by 30%."
         },
         "62001001": {
           "title": "",
@@ -891,8 +891,8 @@
       "monster_level": 70,
       "layer_buff": {
         "62001682": {
-          "title": "62001682_Title",
-          "desc": "62001682_Description"
+          "title": "TBD",
+          "desc": "· Agent DEF increases by 20%, and their <color=#FF5521>Fire DMG</color> increases by 30%.\n· When an <color=#FFFFFF>Armorer</color> specialty Agent hits an enemy, the attack ignores 15% of the enemy's <color=#FF5521>Fire DMG RES</color>. After <color=#FFFFFF>Defensive Assist</color> hits an enemy, it builds up 5% Daze on the target."
         },
         "62001001": {
           "title": "",
@@ -990,8 +990,8 @@
       "monster_level": 70,
       "layer_buff": {
         "62001683": {
-          "title": "62001683_Title",
-          "desc": "62001683_Description"
+          "title": "TBD",
+          "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent launches <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the whole squad's CRIT DMG increases by 50% for 15s. Repeated triggers reset the duration.\n· After an <color=#FFFFFF>Attack</color> specialty Agent  hits an enemy and triggers a CRIT, <color=#A6C5FD>Wind DMG</color> and <color=#F0D12B>Physical DMG</color> dealt increase by 25% for 5s. Repeated triggers reset the duration."
         },
         "62001001": {
           "title": "",

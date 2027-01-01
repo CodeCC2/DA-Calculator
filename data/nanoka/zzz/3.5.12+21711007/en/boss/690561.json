@@ -956,8 +956,8 @@
           "monster_level": 70,
           "layer_buff": {
             "69015604": {
-              "title": "69015604_Title",
-              "desc": "69015604_Description"
+              "title": "",
+              "desc": "· Boss Base DEF <color=#2BAD00>increases by 50%</color>, and their Attribute Anomaly DMG taken <color=#2BAD00>increases by 15%</color>.\n· After <color=#FFAF2C>triggering Shutdown against a Boss's Control Skill</color>, the whole squad inflict <color=#2BAD00>15%</color> increased Daze. When their attacks hit enemies, final DMG <color=#2BAD00>increases by 20%</color> and Sheer DMG <color=#2BAD00>increases by 60%</color>.\n· While a Boss is Stunned, Sharp DMG dealt by the whole squad <color=#2BAD00>increases by 40%</color>."
             },
             "69013304": {
               "title": "",
@@ -968,7 +968,7 @@
             "690562011": {
               "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_ClonedBlackWolf.png",
               "monster_list": {
-                "11803": {
+                "11805": {
                   "id": 40003,
                   "name": "Rewritten - Sanguine Sweeper",
                   "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_ClonedBlackWolf.png",
@@ -981,9 +981,9 @@
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 52569962.279999994,
+                    "hp": 43011787.32,
                     "attack": 2967.1515151515155,
-                    "defence": 476.40000000000003,
+                    "defence": 714.6,
                     "stun": 17876.45,
                     "attribute_infliction": 10.0
                   }
@@ -1000,16 +1000,16 @@
           "b_rank_goal": 10000,
           "selectable_buff": {
             "69015601": {
-              "title": "69015601_Title",
-              "desc": "69015601_Description"
+              "title": "Frostshadow",
+              "desc": "· When a <color=#FFFFFF>Rupture</color> specialty Agent hits an enemy, the attack ignores <color=#2BAD00>25%</color> of the enemy's <color=#98EFF0>Ice DMG RES</color> and <color=#2BAD00>25%</color> of their <color=#FE437E>Ether DMG RES</color>.\n· Agent Sheer DMG <color=#2BAD00>increases by 25%</color>. After an Agent stuns an enemy, the enemy recovers from stun <color=#2BAD00>15%</color> slower for 15s. Repeated triggers reset the duration."
             },
             "69015602": {
-              "title": "69015602_Title",
-              "desc": "69015602_Description"
+              "title": "Wishmark",
+              "desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF <color=#2BAD00>increases by 10%</color>, and DMG dealt by their <color=#FFFFFF>EX Special Attack</color> and <color=#FFFFFF>Ultimate</color> <color=#2BAD00>increases by 40%</color>.\n· When an Agent's attack hits an enemy, the enemy's Stun DMG Multiplier <color=#2BAD00>increases by 20%</color> for 15s. Repeated triggers reset the duration."
             },
             "69015603": {
-              "title": "69015603_Title",
-              "desc": "69015603_Description"
+              "title": "Dazzling Light",
+              "desc": "· When 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents are in the squad, the whole squad's Attribute Anomaly DMG <color=#2BAD00>increases by 10%/30%</color> and their ATK <color=#2BAD00>increases by 5%/15%</color> respectively.\n· After an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, each squad member gains <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 20s."
             }
           }
         }
@@ -1028,9 +1028,9 @@
               "title": "",
               "desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Rupture><color=#FFAF2C>Rupture</color> specialty."
             },
-            "69012302": {
+            "69012304": {
               "title": "",
-              "desc": "· Wandering Hunter's Base DEF increases by 40% in Miasmic Field; when an Agent hits Wandering Hunter with <color=#FFAF2C>Assist Follow-Up or Dodge Counter</color>, 1 stack of <color=#FFFFFF>Wavering</color> is applied. <color=#FFFFFF>Wavering</color> can stack up to 5 times and lasts 15 seconds. Repeated triggers reset the duration.\n· When an Agent's attacks hit Wandering Hunter, for each stack of Wavering, the Agent's Sheer DMG is <color=#FFAF2C>increased by 7%</color>."
+              "desc": "· Wandering Hunter's Base DEF increases by 40% in Miasmic Field; when an Agent hits Wandering Hunter with <color=#FFAF2C>Assist Follow-Up or Dodge Counter</color>, 1 stack of <color=#FFFFFF>Wavering</color> is applied; when they stun the Boss, 2 stacks of <color=#FFFFFF>Wavering</color> are applied. <color=#FFFFFF>Wavering</color> can stack up to 5 times and lasts 30s. Repeated triggers reset the duration.\n· When an Agent's attacks hit Wandering Hunter, for each stack of Wavering, the Agent's Sheer DMG <color=#FFAF2C>increases by 7%</color>."
             },
             "69012303": {
               "title": "",
@@ -1058,7 +1058,7 @@
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 24960506.625,
+                    "hp": 23462876.2275,
                     "attack": 3286.6909090909094,
                     "defence": 1588.0,
                     "stun": 16283.150000000001,
@@ -1082,16 +1082,16 @@
           "b_rank_goal": 6000,
           "selectable_buff": {
             "69015601": {
-              "title": "69015601_Title",
-              "desc": "69015601_Description"
+              "title": "Frostshadow",
+              "desc": "· When a <color=#FFFFFF>Rupture</color> specialty Agent hits an enemy, the attack ignores <color=#2BAD00>25%</color> of the enemy's <color=#98EFF0>Ice DMG RES</color> and <color=#2BAD00>25%</color> of their <color=#FE437E>Ether DMG RES</color>.\n· Agent Sheer DMG <color=#2BAD00>increases by 25%</color>. After an Agent stuns an enemy, the enemy recovers from stun <color=#2BAD00>15%</color> slower for 15s. Repeated triggers reset the duration."
             },
             "69015602": {
-              "title": "69015602_Title",
-              "desc": "69015602_Description"
+              "title": "Wishmark",
+              "desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF <color=#2BAD00>increases by 10%</color>, and DMG dealt by their <color=#FFFFFF>EX Special Attack</color> and <color=#FFFFFF>Ultimate</color> <color=#2BAD00>increases by 40%</color>.\n· When an Agent's attack hits an enemy, the enemy's Stun DMG Multiplier <color=#2BAD00>increases by 20%</color> for 15s. Repeated triggers reset the duration."
             },
             "69015603": {
-              "title": "69015603_Title",
-              "desc": "69015603_Description"
+              "title": "Dazzling Light",
+              "desc": "· When 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents are in the squad, the whole squad's Attribute Anomaly DMG <color=#2BAD00>increases by 10%/30%</color> and their ATK <color=#2BAD00>increases by 5%/15%</color> respectively.\n· After an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, each squad member gains <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 20s."
             }
           }
         },
@@ -1154,67 +1154,69 @@
           "b_rank_goal": 6000,
           "selectable_buff": {
             "69015601": {
-              "title": "69015601_Title",
-              "desc": "69015601_Description"
+              "title": "Frostshadow",
+              "desc": "· When a <color=#FFFFFF>Rupture</color> specialty Agent hits an enemy, the attack ignores <color=#2BAD00>25%</color> of the enemy's <color=#98EFF0>Ice DMG RES</color> and <color=#2BAD00>25%</color> of their <color=#FE437E>Ether DMG RES</color>.\n· Agent Sheer DMG <color=#2BAD00>increases by 25%</color>. After an Agent stuns an enemy, the enemy recovers from stun <color=#2BAD00>15%</color> slower for 15s. Repeated triggers reset the duration."
             },
             "69015602": {
-              "title": "69015602_Title",
-              "desc": "69015602_Description"
+              "title": "Wishmark",
+              "desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF <color=#2BAD00>increases by 10%</color>, and DMG dealt by their <color=#FFFFFF>EX Special Attack</color> and <color=#FFFFFF>Ultimate</color> <color=#2BAD00>increases by 40%</color>.\n· When an Agent's attack hits an enemy, the enemy's Stun DMG Multiplier <color=#2BAD00>increases by 20%</color> for 15s. Repeated triggers reset the duration."
             },
             "69015603": {
-              "title": "69015603_Title",
-              "desc": "69015603_Description"
+              "title": "Dazzling Light",
+              "desc": "· When 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents are in the squad, the whole squad's Attribute Anomaly DMG <color=#2BAD00>increases by 10%/30%</color> and their ATK <color=#2BAD00>increases by 5%/15%</color> respectively.\n· After an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, each squad member gains <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 20s."
             }
           }
         },
         "69056103": {
-          "name": "Unknown Corruption Complex",
+          "name": "Phaethon of the Scorched Horizon",
           "stage_num": 3,
           "monster_level": 70,
           "layer_buff": {
-            "69010305": {
+            "69013003": {
               "title": "",
-              "desc": "· When dealing sufficient DMG to the boss enemy's legs, Impaired will be triggered. <color=#FFAF2C>Upon successfully breaking the boss enemy's legs</color>, the Agent restores <color=#FFAF2C>1,000 Decibels</color>, and the boss gains 1 stack of <color=#FFFFFF>Disintegration</color> for 20 seconds, up to a maximum of 4 stacks. When the Agent's attacks hit an enemy, for each stack of <color=#FFFFFF>Disintegration</color> the target has, CRIT DMG is <color=#FFAF2C>increased by 25%</color>."
+              "desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>Anomaly</color> specialty."
             },
-            "69010307": {
+            "69013601": {
               "title": "",
-              "desc": "· Successfully <color=#FFAF2C>impairing an enemy</color> grants <color=#FFAF2C>800 Performance Points</color>. A maximum of 5,000 Performance Points can be obtained."
+              "desc": "· After Scorched Horizon activates Gale Scorcher, they gain 5 stacks of <color=#FFFFFF>Into Flames</color>. Each stack of <color=#FFFFFF>Into Flames</color> <color=#FFAF2C>increases DMG dealt by 10%</color> and <color=#FFAF2C>reduces CRIT DMG taken by 25%</color>. With <color=#FFFFFF>Into Flames</color> stacks, every time Scorched Horizon is inflicted with an <color=#FFAF2C>Anomaly</color>, one stack of <color=#FFFFFF>Into Flames</color> is lost, and subsequent Abloom DMG taken <color=#FFAF2C>increases by 10%</color> for 15s (max 3 stacks). Repeated triggers reset the duration."
             },
-            "69010306": {
+            "69013602": {
               "title": "",
-              "desc": ""
+              "desc": "· When Scorched Horizon is in <color=#FFFFFF>Gale Scorcher</color> state, Impairing them grants <color=#FFAF2C>1,250 Performance Points</color>. <color=#FFAF2C>Striking down Scorched Horizon when they're attacking in mid-air</color> grants <color=#FFAF2C>1,500 Performance Points</color>. Performing a <color=#FFAF2C>Shutdown</color> against Scorched Horizon's <Term:2000003>Control Skill</Term> grants <color=#FFAF2C>2,000 Performance Points</color>. Max 5,000 Performance Points."
             }
           },
           "layer_room": {
             "690561031": {
-              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_ComplexCorrupted.png",
+              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Mutant.png",
               "monster_list": {
-                "11414": {
-                  "id": 30009,
-                  "name": "Unknown Corruption Complex",
-                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_ComplexCorrupted.png",
+                "31431": {
+                  "id": 40005,
+                  "name": "Phaethon of the Scorched Horizon",
+                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Mutant.png",
                   "element": {
-                    "ice": 0,
+                    "ice": 1,
                     "fire": 0,
-                    "electric": 1,
-                    "ether": 1,
-                    "physical": 0,
-                    "wind": 0
+                    "electric": 0,
+                    "ether": 0,
+                    "physical": -1,
+                    "wind": 1
                   },
                   "stats": {
-                    "hp": 29414283.705,
-                    "attack": 2738.909090909091,
+                    "hp": 27849074.535,
+                    "attack": 2967.1515151515155,
                     "defence": 952.8000000000001,
-                    "stun": 16894.15,
+                    "stun": 19540.25,
                     "attribute_infliction": 10.0
                   }
                 }
               },
               "monster_weakness": {
-                "203": "Electric",
-                "205": "Ether"
+                "202": "Ice",
+                "204": "Wind"
               },
-              "monster_resistance": {},
+              "monster_resistance": {
+                "200": "Physical"
+              },
               "waves_num": 1
             }
           },
@@ -1223,17 +1225,17 @@
           "a_rank_goal": 14000,
           "b_rank_goal": 6000,
           "selectable_buff": {
-            "69015501": {
-              "title": "69015501_Title",
-              "desc": "69015501_Description"
+            "69015601": {
+              "title": "Frostshadow",
+              "desc": "· When a <color=#FFFFFF>Rupture</color> specialty Agent hits an enemy, the attack ignores <color=#2BAD00>25%</color> of the enemy's <color=#98EFF0>Ice DMG RES</color> and <color=#2BAD00>25%</color> of their <color=#FE437E>Ether DMG RES</color>.\n· Agent Sheer DMG <color=#2BAD00>increases by 25%</color>. After an Agent stuns an enemy, the enemy recovers from stun <color=#2BAD00>15%</color> slower for 15s. Repeated triggers reset the duration."
             },
-            "69015502": {
-              "title": "69015502_Title",
-              "desc": "69015502_Description"
+            "69015602": {
+              "title": "Wishmark",
+              "desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF <color=#2BAD00>increases by 10%</color>, and DMG dealt by their <color=#FFFFFF>EX Special Attack</color> and <color=#FFFFFF>Ultimate</color> <color=#2BAD00>increases by 40%</color>.\n· When an Agent's attack hits an enemy, the enemy's Stun DMG Multiplier <color=#2BAD00>increases by 20%</color> for 15s. Repeated triggers reset the duration."
             },
-            "69015503": {
-              "title": "69015503_Title",
-              "desc": "69015503_Description"
+            "69015603": {
+              "title": "Dazzling Light",
+              "desc": "· When 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents are in the squad, the whole squad's Attribute Anomaly DMG <color=#2BAD00>increases by 10%/30%</color> and their ATK <color=#2BAD00>increases by 5%/15%</color> respectively.\n· After an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, each squad member gains <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 20s."
             }
           }
         }

@@ -1,5 +1,5 @@
 {
-  "id": 690571,
+  "id": 690551,
   "name": "Trial",
   "priority": 9,
   "boss_adjust": {
@@ -944,194 +944,51 @@
       "points": 3400
     }
   },
-  "zone_type": 1001,
+  "zone_type": 1002,
   "modes": [
     {
-      "id": 6905711,
-      "zone_type": 1001,
+      "id": 6905521,
+      "zone_type": 1002,
       "zone": {
-        "69057101": {
-          "name": "Newborn Chain - Nameless Kelim",
+        "69055201": {
+          "name": "Integrated - Etheric Other - Truvia",
           "stage_num": 1,
           "monster_level": 70,
           "layer_buff": {
-            "69013005": {
+            "69015405": {
               "title": "",
-              "desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Armorer><color=#FFAF2C>Armorer</color> specialty."
+              "desc": "· While inside the Singularity Leakage Plane, the Boss gains <color=#FFFFFF>$$$Morph$$$</color>, increasing its Anti-Interrupt Level. Agents' CRIT DMG against the Boss increases by <color=#FFAF2C>90%</color>. When the Boss becomes Stunned, it exits the Singularity Leakage Plane and loses <color=#FFFFFF>$$$Morph$$$</color>.\n· When an Agent successfully triggers <Term:2000004></Term> against the Boss, or when the Boss becomes Stunned, the Boss gains 1 stack of <color=#FFFFFF>$$$Shadow Edge$$$</color>, stacking up to 2 times.\n· <color=#FFFFFF>$$$Shadow Edge$$$</color> only takes effect while the Boss is Stunned. Each stack of <color=#FFFFFF>$$$Shadow Edge$$$</color> increases the final DMG Agents deal when their attacks hit the Boss by <color=#FFAF2C>10%</color>, and increases the Sharp DMG they deal by <color=#FFAF2C>15%</color>. When the Boss's Stun ends, all stacks of <color=#FFFFFF>$$$Shadow Edge$$$</color> are removed, and it re-enters the Singularity Leakage Plane."
             },
-            "69015407": {
+            "69015406": {
               "title": "",
-              "desc": "69015407_Description"
+              "desc": "· Each successful <Term:2000004>Chain Parry</Term> against a Boss attack grants an additional <color=#FFAF2C>1,000 Performance Points</color>;\n· After the Boss deploys a Spatial Barrier, each successful stomp on a golden area that triggers a Defensive Assist grants an additional <color=#FFAF2C>1,500 Performance Points</color>; up to 5,000 Performance Points can be earned this way."
             },
-            "69015108": {
+            "69015404": {
               "title": "",
-              "desc": "· Successfully <color=#FFAF2C>defeating a split clone</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Performing <color=#FFAF2C>Shutdown</color> on a Boss's <color=#FFAF2C>Control Skill</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Successfully <color=#FFAF2C>breaking a Creator Ritual Sword</color> grants <color=#FFAF2C>1500 Performance Points</color>, up to a maximum of 5000 Performance Points."
+              "desc": ""
             }
           },
           "layer_room": {
-            "690571011": {
-              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Transgressor.png",
+            "690552011": {
+              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_HollowHeretics.png",
               "monster_list": {
-                "31821": {
-                  "id": 40013,
-                  "name": "Newborn Chain",
-                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Transgressor.png",
-                  "element": {
-                    "ice": -1,
-                    "fire": 1,
-                    "electric": 0,
-                    "ether": 0,
-                    "physical": 0,
-                    "wind": 0
-                  },
-                  "stats": {
-                    "hp": 40958463.779999994,
-                    "attack": 3925.769696969697,
-                    "defence": 952.8000000000001,
-                    "stun": 19006.8,
-                    "attribute_infliction": 10.0
-                  }
-                }
-              },
-              "monster_weakness": {
-                "201": "Fire"
-              },
-              "monster_resistance": {
-                "202": "Ice"
-              },
-              "waves_num": 1
-            }
-          },
-          "goal_type": 2,
-          "s_rank_goal": 20000,
-          "a_rank_goal": 14000,
-          "b_rank_goal": 6000,
-          "selectable_buff": {
-            "69015201": {
-              "title": "Pierce",
-              "desc": "· <color=#FFFFFF>Armorer</color> specialty Agents gain <color=#2BAD00>25%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>25%</color> Sharp DMG. After an attack hits an enemy, it increases their Stun DMG Multiplier by <color=#2BAD00>15%</color> for 10s. Repeated triggers reset the duration, and this effect cannot stack.\n· When an Agent triggers <color=#FFFFFF>Maim</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
-            },
-            "69015408": {
-              "title": "69015408_Title",
-              "desc": "69015408_Description"
-            },
-            "69015203": {
-              "title": "Reverse Surge",
-              "desc": "· When 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents are in the squad, the whole squad's ATK <color=#2BAD00>increases by 10%/20%</color> respectively.\n· When an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad restores <color=#2BAD00>10 Energy</color>. This effect can trigger once every 15s."
-            }
-          }
-        },
-        "69057102": {
-          "name": "Kusarikku",
-          "stage_num": 2,
-          "monster_level": 70,
-          "layer_buff": {
-            "69013005": {
-              "title": "",
-              "desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Armorer><color=#FFAF2C>Armorer</color> specialty."
-            },
-            "69015304": {
-              "title": "",
-              "desc": "· Attribute Anomaly DMG taken by Kusarikku is <color=#FFAF2C>reduced by 40%</color>.\n· When an Agent successfully uses a Defensive Assist against Kusarikku's <Term:2000005></Term>, applies 1 stack of Exposed to Kusarikku. When Kusarikku becomes Stunned, applies 2 stacks of Exposed. Each stack of Exposed increases the <color=#FFAF2C>Laceration DMG Kusarikku receives by 15%</color>. Exposed can stack up to 4 times and lasts <color=#FFAF2C>40</color>s. Repeated triggers reset the duration."
-            },
-            "69014507": {
-              "title": "",
-              "desc": "· After Kusarikku activates Corruptive Barrier, use <color=#FFFFFF>Defensive Assist</color> to counter Kusarikku's <Term:2000005></Term> and leave it Impaired to gain <color=#FFAF2C>1000 Performance Points</color>; successfully countering a <Term:2000005></Term> with <color=#FFFFFF>Defensive Assist</color> grants <color=#FFAF2C>700 Performance Points</color>; executing a <color=#FFAF2C>Shutdown</color> on Kusarikku's <Term:2000003></Term> grants <color=#FFAF2C>2000 Performance Points</color>. A maximum of 5000 Performance Points can be obtained."
-            }
-          },
-          "layer_room": {
-            "690571021": {
-              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Larval.png",
-              "monster_list": {
-                "31711": {
-                  "id": 40010,
-                  "name": "Kusarikku",
-                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Larval.png",
-                  "element": {
-                    "ice": -1,
-                    "fire": 1,
-                    "electric": 1,
-                    "ether": 0,
-                    "physical": 0,
-                    "wind": 0
-                  },
-                  "stats": {
-                    "hp": 30871262.7,
-                    "attack": 3286.6909090909094,
-                    "defence": 952.8000000000001,
-                    "stun": 18933.95,
-                    "attribute_infliction": 10.0
-                  }
-                }
-              },
-              "monster_weakness": {
-                "201": "Fire",
-                "203": "Electric"
-              },
-              "monster_resistance": {
-                "202": "Ice"
-              },
-              "waves_num": 1
-            }
-          },
-          "goal_type": 2,
-          "s_rank_goal": 20000,
-          "a_rank_goal": 14000,
-          "b_rank_goal": 6000,
-          "selectable_buff": {
-            "69015301": {
-              "title": "Peak",
-              "desc": "· When a <color=#FFFFFF>Defense</color> specialty Agent is in the squad, the whole squad's DEF <color=#2BAD00>increases by 15%</color>, and attacks ignore <color=#2BAD00>10%</color> of enemy <color=#FF5521>Fire DMG RES</color> on hit. This effect cannot stack.\n· After an <color=#FFFFFF>Armorer</color> specialty Agent triggers a critical hit, they restore <color=#2BAD00>300 Decibels</color>, and their Sharp DMG <color=#2BAD00>increases by 15%</color> for 15s. Repeated triggers reset the duration. The Decibel recovery effect can trigger once every 15s."
-            },
-            "69015302": {
-              "title": "Ionize",
-              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents deal <color=#2BAD00>10% more</color> Attribute Anomaly DMG and <color=#2BAD00>30% more</color> <color=#FFFFFF>Disorder</color> DMG.\n· When an Agent inflicts <color=#2EB6FF>Electric Anomaly</color> on an enemy, the enemy's DEF <color=#2BAD00>reduces by 25%</color> and All-Attribute DMG RES <color=#2BAD00>reduces by 10%</color> for 15s. Repeated triggers reset the duration."
-            },
-            "69015303": {
-              "title": "Flame Bloom",
-              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents' <color=#FF5521>Fire</color> and <color=#FE437E>Ether</color> Anomaly Buildup Rates <color=#2BAD00>increase by 15%</color>.\n· When an Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, the whole squad <color=#2BAD00>restores 20 Energy</color>, and their Attribute Anomaly DMG <color=#2BAD00>increases by 15%</color> for 20s. This effect can trigger once every 20s."
-            }
-          }
-        },
-        "69057103": {
-          "name": "Girtablullu",
-          "stage_num": 3,
-          "monster_level": 70,
-          "layer_buff": {
-            "69013003": {
-              "title": "",
-              "desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>Anomaly</color> specialty."
-            },
-            "69013903": {
-              "title": "69013903_Title",
-              "desc": "· Whenever an Agent inflicts an Anomaly on the Boss, they apply 1 stack of Shadow to it. Each stack of Shadow increases the Boss's <color=#2BAD00>Anomaly DMG taken by 7.5%</color> and additionally increases its Vortex DMG taken <color=#2BAD00>by 5%</color> for <color=#2BAD00>10s</color>. Shadow can stack up to <color=#2BAD00>3 times</color>. The duration of each stack is calculated separately. During <Term:2000001>Corruptive Barrier</Term>, applying Shadow to the Boss additionally reduces the <color=#FFAF2C>Corruptive Barrier</color> by <color=#2BAD00>20% of its max value</color> and accumulates <color=#2BAD00>15% Daze</color> (cannot be repeatedly triggered within 15s). When the <color=#FFAF2C>Corruptive Barrier</color> is broken, the Boss immediately gains max stacks of Shadow. When the Boss is Stunned, all Shadow stacks are removed and an equal number of Laceration stacks are applied. Each stack of Laceration reduces the Boss's <color=#2BAD00>Anomaly Buildup RES by 5%</color> and increases its <color=#2BAD00>Stun DMG Multiplier by 10%</color>. When the Boss's Stunned state ends, all Laceration stacks are removed."
-            },
-            "69013904": {
-              "title": "69013904_Title",
-              "desc": "· Each successful parry against Girtablullu's consecutive downward smashes after it activates Corruptive Barrier grants <color=#FFAF2C>1,000 Performance Points</color>. Successfully triggering a <Term:2000004>Chain Parry</Term> against the final slam grants an additional <color=#FFAF2C>1,000 Performance Points</color>. <color=#FFAF2C>Successfully breaking the Corruptive Barrier</color> grants <color=#FFAF2C>1,500 Performance Points</color>. Maximum obtainable Performance Points: 5,000."
-            }
-          },
-          "layer_room": {
-            "690571031": {
-              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Girtablu.png",
-              "monster_list": {
-                "31661": {
-                  "id": 40006,
-                  "name": "Girtablullu",
-                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Girtablu.png",
+                "31737": {
+                  "id": 40021,
+                  "name": "Integrated - Truvia",
+                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowHeretics.png",
                   "element": {
                     "ice": 0,
                     "fire": 0,
                     "electric": 0,
                     "ether": 0,
                     "physical": 0,
-                    "wind": 1
+                    "wind": 0
                   },
                   "stats": {
-                    "hp": 23061184.83,
+                    "hp": 34755052.32,
                     "attack": 3286.6909090909094,
                     "defence": 952.8000000000001,
-                    "stun": 21037.2,
+                    "stun": 20430.9,
                     "attribute_infliction": 10.0
                   }
                 }
@@ -1144,21 +1001,235 @@
             }
           },
           "goal_type": 2,
+          "s_rank_goal": 30000,
+          "a_rank_goal": 20000,
+          "b_rank_goal": 10000,
+          "selectable_buff": {
+            "69015501": {
+              "title": "Bladesong",
+              "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent  hits an enemy, the attack reduces the enemy's DEF by <color=#2BAD00>25%</color> for 20s. Repeated triggers reset the duration.\n· After an <color=#FFFFFF>Attack</color> specialty Agent  launches <color=#FFFFFF>EX Special Attack</color>, their ATK <color=#2BAD00>increases by 15%</color>, and their CRIT DMG <color=#2BAD00>increases by 60%</color>; after any Agent activates or extends <color=#FFFFFF>Ether Veil</color>, the whole squad gains the same buff, which lasts for 30s. Repeated triggers reset the duration."
+            },
+            "69015502": {
+              "title": "Full Bloom",
+              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents gain <color=#2BAD00>10% increased ATK</color>. Their <color=#2EB6FF>Electric DMG</color> and <color=#FE437E>Ether DMG</color> <color=#2BAD00>increase by 25%</color>; their <color=#2EB6FF>Electric Anomaly Buildup Rate</color> and <color=#FE437E>Ether Anomaly Buildup Rate</color> <color=#2BAD00>increase by 15%</color>.\n· Dealing <color=#FFFFFF>Disorder</color> or <color=#FFFFFF>Abloom</color> DMG to an enemy reduces their DEF by <color=#2BAD00>15%</color> for 15s. Repeated triggers reset the duration."
+            },
+            "69015503": {
+              "title": "Blazing Banner",
+              "desc": "· Daze inflicted by Agents <color=#2BAD00>increases by 10%</color>, and their <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 20%</color>.\n· After an Agent stuns an enemy, the whole squad's Sharp DMG <color=#2BAD00>increases by 30%</color> and the enemy recovers from Stun <color=#2BAD00>10%</color> slower for 2s. Repeated triggers reset the duration."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 6905511,
+      "zone_type": 1001,
+      "zone": {
+        "69055101": {
+          "name": "Unknown Corruption Complex",
+          "stage_num": 1,
+          "monster_level": 70,
+          "layer_buff": {
+            "69010305": {
+              "title": "",
+              "desc": "· When dealing sufficient DMG to the boss enemy's legs, Impaired will be triggered. <color=#FFAF2C>Upon successfully breaking the boss enemy's legs</color>, the Agent restores <color=#FFAF2C>1,000 Decibels</color>, and the boss gains 1 stack of <color=#FFFFFF>Disintegration</color> for 20 seconds, up to a maximum of 4 stacks. When the Agent's attacks hit an enemy, for each stack of <color=#FFFFFF>Disintegration</color> the target has, CRIT DMG is <color=#FFAF2C>increased by 25%</color>."
+            },
+            "69010307": {
+              "title": "",
+              "desc": "· Successfully <color=#FFAF2C>impairing an enemy</color> grants <color=#FFAF2C>800 Performance Points</color>. A maximum of 5,000 Performance Points can be obtained."
+            },
+            "69010309": {
+              "title": "",
+              "desc": ""
+            }
+          },
+          "layer_room": {
+            "690551011": {
+              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_ComplexCorrupted.png",
+              "monster_list": {
+                "11414": {
+                  "id": 30009,
+                  "name": "Unknown Corruption Complex",
+                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_ComplexCorrupted.png",
+                  "element": {
+                    "ice": 0,
+                    "fire": 0,
+                    "electric": 1,
+                    "ether": 1,
+                    "physical": 0,
+                    "wind": 0
+                  },
+                  "stats": {
+                    "hp": 27749324.25,
+                    "attack": 2738.909090909091,
+                    "defence": 952.8000000000001,
+                    "stun": 16894.15,
+                    "attribute_infliction": 10.0
+                  }
+                }
+              },
+              "monster_weakness": {
+                "203": "Electric",
+                "205": "Ether"
+              },
+              "monster_resistance": {},
+              "waves_num": 1
+            }
+          },
+          "goal_type": 2,
           "s_rank_goal": 20000,
           "a_rank_goal": 14000,
           "b_rank_goal": 6000,
           "selectable_buff": {
-            "69015201": {
-              "title": "Pierce",
-              "desc": "· <color=#FFFFFF>Armorer</color> specialty Agents gain <color=#2BAD00>25%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>25%</color> Sharp DMG. After an attack hits an enemy, it increases their Stun DMG Multiplier by <color=#2BAD00>15%</color> for 10s. Repeated triggers reset the duration, and this effect cannot stack.\n· When an Agent triggers <color=#FFFFFF>Maim</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
+            "69015501": {
+              "title": "Bladesong",
+              "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent  hits an enemy, the attack reduces the enemy's DEF by <color=#2BAD00>25%</color> for 20s. Repeated triggers reset the duration.\n· After an <color=#FFFFFF>Attack</color> specialty Agent  launches <color=#FFFFFF>EX Special Attack</color>, their ATK <color=#2BAD00>increases by 15%</color>, and their CRIT DMG <color=#2BAD00>increases by 60%</color>; after any Agent activates or extends <color=#FFFFFF>Ether Veil</color>, the whole squad gains the same buff, which lasts for 30s. Repeated triggers reset the duration."
             },
-            "69015408": {
-              "title": "69015408_Title",
-              "desc": "69015408_Description"
+            "69015502": {
+              "title": "Full Bloom",
+              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents gain <color=#2BAD00>10% increased ATK</color>. Their <color=#2EB6FF>Electric DMG</color> and <color=#FE437E>Ether DMG</color> <color=#2BAD00>increase by 25%</color>; their <color=#2EB6FF>Electric Anomaly Buildup Rate</color> and <color=#FE437E>Ether Anomaly Buildup Rate</color> <color=#2BAD00>increase by 15%</color>.\n· Dealing <color=#FFFFFF>Disorder</color> or <color=#FFFFFF>Abloom</color> DMG to an enemy reduces their DEF by <color=#2BAD00>15%</color> for 15s. Repeated triggers reset the duration."
             },
-            "69015203": {
-              "title": "Reverse Surge",
-              "desc": "· When 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents are in the squad, the whole squad's ATK <color=#2BAD00>increases by 10%/20%</color> respectively.\n· When an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad restores <color=#2BAD00>10 Energy</color>. This effect can trigger once every 15s."
+            "69015503": {
+              "title": "Blazing Banner",
+              "desc": "· Daze inflicted by Agents <color=#2BAD00>increases by 10%</color>, and their <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 20%</color>.\n· After an Agent stuns an enemy, the whole squad's Sharp DMG <color=#2BAD00>increases by 30%</color> and the enemy recovers from Stun <color=#2BAD00>10%</color> slower for 2s. Repeated triggers reset the duration."
+            }
+          }
+        },
+        "69055102": {
+          "name": "Girtablullu - Stagnant Aberrant",
+          "stage_num": 2,
+          "monster_level": 70,
+          "layer_buff": {
+            "69013003": {
+              "title": "",
+              "desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>Anomaly</color> specialty."
+            },
+            "69014405": {
+              "title": "69014405_Title",
+              "desc": "· When an Agent inflicts an Attribute Anomaly on an enemy, the target enemy gains 1 stack of Blight Mark of the corresponding attribute, lasting 30s and stacking up to 2 times. Repeated triggers of same-attribute Blight Mark reset its duration.\n· For every stack of Blight Mark inflicted, the enemies <color=#FFAF2C>take 8% more Attribute Anomaly DMG</color>, and <color=#FFAF2C>DMG taken by <Term:2000001></Term> increases by 8%</color>.\n· When inflicting Impaired or Shutdown on an enemy, <color=#FFAF2C>the whole squad's Anomaly Proficiency increases by 60 pts</color>, lasting 30s. Repeated triggers reset the duration."
+            },
+            "69014406": {
+              "title": "69014406_Title",
+              "desc": "· Successfully <color=#FFAF2C>inflicting Impaired</color> grants <color=#FFAF2C>1000 Performance Points</color>; successfully <color=#FFAF2C>countering <Term:2000003></Term></color> grants <color=#FFAF2C>500 Performance Points</color> each time; <color=#FFAF2C>preventing an enemy's Corruptive Barrier from completing its charge</color> and rendering them Impaired grants <color=#FFAF2C>1,500 Performance Points</color>.  During the <Term:2000003></Term>, when triggering <color=#FFAF2C>Shutdown</color> via <color=#FFAF2C><Term:2000006></Term></color>, obtain the remaining Performance Points available from the current <color=#FFAF2C>Control Skill</color>. Maximum obtainable Performance Points: 5,000."
+            }
+          },
+          "layer_room": {
+            "690551021": {
+              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_GirReborn.png",
+              "monster_list": {
+                "31674": {
+                  "id": 40008,
+                  "name": "Girtablullu - Stagnant Aberrant",
+                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_GirReborn.png",
+                  "element": {
+                    "ice": 0,
+                    "fire": 0,
+                    "electric": 0,
+                    "ether": 0,
+                    "physical": 0,
+                    "wind": 0
+                  },
+                  "stats": {
+                    "hp": 25947397.215,
+                    "attack": 3286.6909090909094,
+                    "defence": 952.8000000000001,
+                    "stun": 23276.75,
+                    "attribute_infliction": 10.0
+                  }
+                }
+              },
+              "monster_weakness": {},
+              "monster_resistance": {},
+              "waves_num": 1
+            }
+          },
+          "goal_type": 2,
+          "s_rank_goal": 20000,
+          "a_rank_goal": 14000,
+          "b_rank_goal": 6000,
+          "selectable_buff": {
+            "69015501": {
+              "title": "Bladesong",
+              "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent  hits an enemy, the attack reduces the enemy's DEF by <color=#2BAD00>25%</color> for 20s. Repeated triggers reset the duration.\n· After an <color=#FFFFFF>Attack</color> specialty Agent  launches <color=#FFFFFF>EX Special Attack</color>, their ATK <color=#2BAD00>increases by 15%</color>, and their CRIT DMG <color=#2BAD00>increases by 60%</color>; after any Agent activates or extends <color=#FFFFFF>Ether Veil</color>, the whole squad gains the same buff, which lasts for 30s. Repeated triggers reset the duration."
+            },
+            "69015502": {
+              "title": "Full Bloom",
+              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents gain <color=#2BAD00>10% increased ATK</color>. Their <color=#2EB6FF>Electric DMG</color> and <color=#FE437E>Ether DMG</color> <color=#2BAD00>increase by 25%</color>; their <color=#2EB6FF>Electric Anomaly Buildup Rate</color> and <color=#FE437E>Ether Anomaly Buildup Rate</color> <color=#2BAD00>increase by 15%</color>.\n· Dealing <color=#FFFFFF>Disorder</color> or <color=#FFFFFF>Abloom</color> DMG to an enemy reduces their DEF by <color=#2BAD00>15%</color> for 15s. Repeated triggers reset the duration."
+            },
+            "69015503": {
+              "title": "Blazing Banner",
+              "desc": "· Daze inflicted by Agents <color=#2BAD00>increases by 10%</color>, and their <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 20%</color>.\n· After an Agent stuns an enemy, the whole squad's Sharp DMG <color=#2BAD00>increases by 30%</color> and the enemy recovers from Stun <color=#2BAD00>10%</color> slower for 2s. Repeated triggers reset the duration."
+            }
+          }
+        },
+        "69055103": {
+          "name": "Notorious - Pompey",
+          "stage_num": 3,
+          "monster_level": 70,
+          "layer_buff": {
+            "69014104": {
+              "title": "69014104_Title",
+              "desc": "· When an Agent <color=#FFAF2C>hits a Boss with Defensive Assist or Chain Attack</color>, they apply 1 stack of <color=#FFFFFF>Weakening</color> to the target for 20s. The duration of each stack is calculated separately. When an Agent's attack hits a Boss, for each stack of <color=#FFFFFF>Weakening</color> on the Boss, the Agent's CRIT DMG <color=#FFAF2C>increases by 15%</color>, and their Laceration DMG <color=#FFAF2C>increases by 5%</color>.\n· When a Boss has 4 stacks of <color=#FFFFFF>Weakening</color>, Defensive Assist deflects the Boss's attack, causing Stagger.\n· Bosses take 30% less Attribute Anomaly DMG and gain <color=#FFAF2C>increased Anti-Interrupt</color> against Attribute Anomalies."
+            },
+            "69014105": {
+              "title": "",
+              "desc": "· Successfully <color=#FFAF2C>triggering a Perfect Assist</color> grants <color=#FFAF2C>600 Performance Points</color>. A maximum of 5,000 Performance Points can be obtained."
+            },
+            "69014106": {
+              "title": "",
+              "desc": ""
+            }
+          },
+          "layer_room": {
+            "690551031": {
+              "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_NotoriousPompey.png",
+              "monster_list": {
+                "11881": {
+                  "id": 300211,
+                  "name": "Notorious - Pompey",
+                  "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_NotoriousPompey.png",
+                  "element": {
+                    "ice": 0,
+                    "fire": 1,
+                    "electric": -1,
+                    "ether": 0,
+                    "physical": 0,
+                    "wind": 0
+                  },
+                  "stats": {
+                    "hp": 24155685.72,
+                    "attack": 3948.5939393939398,
+                    "defence": 952.8000000000001,
+                    "stun": 16647.4,
+                    "attribute_infliction": 10.0
+                  }
+                }
+              },
+              "monster_weakness": {
+                "201": "Fire"
+              },
+              "monster_resistance": {
+                "203": "Electric"
+              },
+              "waves_num": 1
+            }
+          },
+          "goal_type": 2,
+          "s_rank_goal": 20000,
+          "a_rank_goal": 14000,
+          "b_rank_goal": 6000,
+          "selectable_buff": {
+            "69015501": {
+              "title": "Bladesong",
+              "desc": "· After a <color=#FFFFFF>Support</color> specialty Agent  hits an enemy, the attack reduces the enemy's DEF by <color=#2BAD00>25%</color> for 20s. Repeated triggers reset the duration.\n· After an <color=#FFFFFF>Attack</color> specialty Agent  launches <color=#FFFFFF>EX Special Attack</color>, their ATK <color=#2BAD00>increases by 15%</color>, and their CRIT DMG <color=#2BAD00>increases by 60%</color>; after any Agent activates or extends <color=#FFFFFF>Ether Veil</color>, the whole squad gains the same buff, which lasts for 30s. Repeated triggers reset the duration."
+            },
+            "69015502": {
+              "title": "Full Bloom",
+              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents gain <color=#2BAD00>10% increased ATK</color>. Their <color=#2EB6FF>Electric DMG</color> and <color=#FE437E>Ether DMG</color> <color=#2BAD00>increase by 25%</color>; their <color=#2EB6FF>Electric Anomaly Buildup Rate</color> and <color=#FE437E>Ether Anomaly Buildup Rate</color> <color=#2BAD00>increase by 15%</color>.\n· Dealing <color=#FFFFFF>Disorder</color> or <color=#FFFFFF>Abloom</color> DMG to an enemy reduces their DEF by <color=#2BAD00>15%</color> for 15s. Repeated triggers reset the duration."
+            },
+            "69015503": {
+              "title": "Blazing Banner",
+              "desc": "· Daze inflicted by Agents <color=#2BAD00>increases by 10%</color>, and their <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 20%</color>.\n· After an Agent stuns an enemy, the whole squad's Sharp DMG <color=#2BAD00>increases by 30%</color> and the enemy recovers from Stun <color=#2BAD00>10%</color> slower for 2s. Repeated triggers reset the duration."
             }
           }
         }

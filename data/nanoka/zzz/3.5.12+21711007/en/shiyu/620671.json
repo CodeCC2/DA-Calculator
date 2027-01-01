@@ -9,8 +9,8 @@
       "monster_level": 50,
       "layer_buff": {
         "62001671": {
-          "title": "62001671_Title",
-          "desc": "62001671_Description"
+          "title": "TBD",
+          "desc": "· Agent Sheer DMG increases by 15%, and their <color=#98EFF0>Ice DMG</color> as well as <color=#FE437E>Ether DMG</color> increase by 25%.\n· After a <color=#FFFFFF>Rupture</color> specialty Agent launches <color=#FFFFFF>EX Special Attack</color>, their CRIT DMG increases by 40% for 30s. Repeated triggers reset the duration."
         }
       },
       "child": [],
@@ -250,8 +250,8 @@
       "monster_level": 55,
       "layer_buff": {
         "62001671": {
-          "title": "62001671_Title",
-          "desc": "62001671_Description"
+          "title": "TBD",
+          "desc": "· Agent Sheer DMG increases by 15%, and their <color=#98EFF0>Ice DMG</color> as well as <color=#FE437E>Ether DMG</color> increase by 25%.\n· After a <color=#FFFFFF>Rupture</color> specialty Agent launches <color=#FFFFFF>EX Special Attack</color>, their CRIT DMG increases by 40% for 30s. Repeated triggers reset the duration."
         }
       },
       "child": [],
@@ -453,8 +453,8 @@
       "monster_level": 60,
       "layer_buff": {
         "62001671": {
-          "title": "62001671_Title",
-          "desc": "62001671_Description"
+          "title": "TBD",
+          "desc": "· Agent Sheer DMG increases by 15%, and their <color=#98EFF0>Ice DMG</color> as well as <color=#FE437E>Ether DMG</color> increase by 25%.\n· After a <color=#FFFFFF>Rupture</color> specialty Agent launches <color=#FFFFFF>EX Special Attack</color>, their CRIT DMG increases by 40% for 30s. Repeated triggers reset the duration."
         }
       },
       "child": [],
@@ -694,8 +694,8 @@
       "monster_level": 65,
       "layer_buff": {
         "62001671": {
-          "title": "62001671_Title",
-          "desc": "62001671_Description"
+          "title": "TBD",
+          "desc": "· Agent Sheer DMG increases by 15%, and their <color=#98EFF0>Ice DMG</color> as well as <color=#FE437E>Ether DMG</color> increase by 25%.\n· After a <color=#FFFFFF>Rupture</color> specialty Agent launches <color=#FFFFFF>EX Special Attack</color>, their CRIT DMG increases by 40% for 30s. Repeated triggers reset the duration."
         }
       },
       "child": [],
@@ -799,16 +799,16 @@
       "monster_level": 0,
       "layer_buff": {
         "62001671": {
-          "title": "62001671_Title",
-          "desc": "62001671_Description"
+          "title": "TBD",
+          "desc": "· Agent Sheer DMG increases by 15%, and their <color=#98EFF0>Ice DMG</color> as well as <color=#FE437E>Ether DMG</color> increase by 25%.\n· After a <color=#FFFFFF>Rupture</color> specialty Agent launches <color=#FFFFFF>EX Special Attack</color>, their CRIT DMG increases by 40% for 30s. Repeated triggers reset the duration."
         },
         "62001672": {
-          "title": "62001672_Title",
-          "desc": "62001672_Description"
+          "title": "TBD",
+          "desc": "· When there are <color=#FFFFFF>Assist</color> specialty Agents in the squad, the whole squad's CRIT DMG increases by 50%.\n· When an <color=#FFFFFF>Attack</color> specialty Agent hits an enemy, the attack ignores 25% of their <color=#F0D12B>Physical DMG RES</color> and 25% of their <color=#A6C5FD>Wind DMG RES</color>."
         },
         "62001673": {
-          "title": "62001673_Title",
-          "desc": "62001673_Description"
+          "title": "TBD",
+          "desc": "· Agent <color=#FF5521>Fire DMG</color> increases by 30%, and their ATK increases by 10%.\n· When an Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, the whole squad's Attribute Anomaly DMG increases by 20% for 15s. Repeated triggers reset the duration."
         }
       },
       "child": [
@@ -829,8 +829,8 @@
       "monster_level": 70,
       "layer_buff": {
         "62001671": {
-          "title": "62001671_Title",
-          "desc": "62001671_Description"
+          "title": "TBD",
+          "desc": "· Agent Sheer DMG increases by 15%, and their <color=#98EFF0>Ice DMG</color> as well as <color=#FE437E>Ether DMG</color> increase by 25%.\n· After a <color=#FFFFFF>Rupture</color> specialty Agent launches <color=#FFFFFF>EX Special Attack</color>, their CRIT DMG increases by 40% for 30s. Repeated triggers reset the duration."
         },
         "62001001": {
           "title": "",
@@ -929,8 +929,8 @@
       "monster_level": 70,
       "layer_buff": {
         "62001672": {
-          "title": "62001672_Title",
-          "desc": "62001672_Description"
+          "title": "TBD",
+          "desc": "· When there are <color=#FFFFFF>Assist</color> specialty Agents in the squad, the whole squad's CRIT DMG increases by 50%.\n· When an <color=#FFFFFF>Attack</color> specialty Agent hits an enemy, the attack ignores 25% of their <color=#F0D12B>Physical DMG RES</color> and 25% of their <color=#A6C5FD>Wind DMG RES</color>."
         },
         "62001001": {
           "title": "",
@@ -1049,8 +1049,8 @@
       "monster_level": 70,
       "layer_buff": {
         "62001673": {
-          "title": "62001673_Title",
-          "desc": "62001673_Description"
+          "title": "TBD",
+          "desc": "· Agent <color=#FF5521>Fire DMG</color> increases by 30%, and their ATK increases by 10%.\n· When an Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, the whole squad's Attribute Anomaly DMG increases by 20% for 15s. Repeated triggers reset the duration."
         },
         "62001001": {
           "title": "",

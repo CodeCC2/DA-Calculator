@@ -951,17 +951,17 @@
       "zone_type": 1002,
       "zone": {
         "69054201": {
-          "name": "OfficialName_Monster_HollowHeretics",
+          "name": "Integrated - Etheric Other - Truvia",
           "stage_num": 1,
           "monster_level": 70,
           "layer_buff": {
             "69015405": {
               "title": "",
-              "desc": "69015405_Description"
+              "desc": "· While inside the Singularity Leakage Plane, the Boss gains <color=#FFFFFF>$$$Morph$$$</color>, increasing its Anti-Interrupt Level. Agents' CRIT DMG against the Boss increases by <color=#FFAF2C>90%</color>. When the Boss becomes Stunned, it exits the Singularity Leakage Plane and loses <color=#FFFFFF>$$$Morph$$$</color>.\n· When an Agent successfully triggers <Term:2000004></Term> against the Boss, or when the Boss becomes Stunned, the Boss gains 1 stack of <color=#FFFFFF>$$$Shadow Edge$$$</color>, stacking up to 2 times.\n· <color=#FFFFFF>$$$Shadow Edge$$$</color> only takes effect while the Boss is Stunned. Each stack of <color=#FFFFFF>$$$Shadow Edge$$$</color> increases the final DMG Agents deal when their attacks hit the Boss by <color=#FFAF2C>10%</color>, and increases the Sharp DMG they deal by <color=#FFAF2C>15%</color>. When the Boss's Stun ends, all stacks of <color=#FFFFFF>$$$Shadow Edge$$$</color> are removed, and it re-enters the Singularity Leakage Plane."
             },
             "69015406": {
               "title": "",
-              "desc": "69015406_Description"
+              "desc": "· Each successful <Term:2000004>Chain Parry</Term> against a Boss attack grants an additional <color=#FFAF2C>1,000 Performance Points</color>;\n· After the Boss deploys a Spatial Barrier, each successful stomp on a golden area that triggers a Defensive Assist grants an additional <color=#FFAF2C>1,500 Performance Points</color>; up to 5,000 Performance Points can be earned this way."
             },
             "69015404": {
               "title": "",
@@ -974,7 +974,7 @@
               "monster_list": {
                 "31737": {
                   "id": 40021,
-                  "name": "BriefName_Monster_HollowHeretics",
+                  "name": "Integrated - Truvia",
                   "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowHeretics.png",
                   "element": {
                     "ice": 0,
@@ -985,7 +985,7 @@
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 33633921.6,
+                    "hp": 34755052.32,
                     "attack": 3286.6909090909094,
                     "defence": 952.8000000000001,
                     "stun": 20430.9,
@@ -1006,16 +1006,16 @@
           "b_rank_goal": 10000,
           "selectable_buff": {
             "69015401": {
-              "title": "69015401_Title",
-              "desc": "69015401_Description"
+              "title": "Wind Hymn",
+              "desc": "·  When there are <color=#FFFFFF>Assist</color> specialty Agents in the squad, the whole squad's CRIT DMG <color=#2BAD00>increases by 60%</color>, and their ATK <color=#2BAD00>increases by 10%</color>.\n· When an Agent hits an enemy, the attack ignores <color=#2BAD00>25%</color> of their <color=#A6C5FD>Wind DMG RES</color> and <color=#2BAD00>25%</color> of their <color=#F0D12B>Physical DMG RES</color>; <color=#FFFFFF>Basic Attack</color> DMG increases by <color=#2BAD00>40%</color>."
             },
             "69015402": {
-              "title": "69015402_Title",
-              "desc": "69015402_Description"
+              "title": "Sharp Flames",
+              "desc": "· After an <color=#FFFFFF>Armorer</color> specialty Agent triggers <color=#FFFFFF>Defensive Assist</color> and hits an enemy, the enemy accumulates <color=#2BAD00>5%</color> Daze (this effect can trigger once every 5s); when they hit an enemy, the attack ignores <color=#2BAD00>25%</color> of the enemy's <color=#FF5521>Fire DMG RES</color>.\n· When an Agent hits an enemy and triggers a critical hit, their DEF <color=#2BAD00>increases by 15%</color> for 5s. Repeated triggers reset the duration."
             },
             "69015403": {
-              "title": "69015403_Title",
-              "desc": "69015403_Description"
+              "title": "Dreadnet",
+              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents gain <color=#2BAD00>25% increased</color> <color=#2EB6FF>Electric DMG</color>, <color=#2BAD00>15% increased</color> <color=#2EB6FF>Electric Anomaly Buildup Rate</color>, and deal <color=#2BAD00>35% increased</color> <color=#FFFFFF>Disorder</color> DMG.\n· After an Agent inflicts an <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad deals <color=#2BAD00>25% increased</color> Attribute Anomaly DMG for 15s. Repeated triggers reset the duration."
             }
           }
         }
@@ -1034,9 +1034,9 @@
               "title": "",
               "desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Attack><color=#FFAF2C>Attack</color> specialty."
             },
-            "69011902": {
+            "69011905": {
               "title": "",
-              "desc": "· When an Agent hits The Defiler with Defensive Assist, the whole squad gains 1 stack of <color=#FFFFFF>Adjudication</color>; when an Agent knocks down The Defiler attacking in mid-air, the whole squad gains 4 stacks of <color=#FFFFFF>Adjudication</color>. Adjudication can stack up to 6 times and lasts for 30 seconds. Repeated triggers reset the duration.\n· For each stack of <color=#FFFFFF>Adjudication</color>, the Agent's CRIT DMG <color=#2BAD00>increases by 7%</color>, Physical DMG <color=#2BAD00>increases by 7%</color>, and Electric DMG <color=#2BAD00>increases by 7%</color>.\n· The Defiler receives 25% less Attribute Anomaly DMG."
+              "desc": "· When an Agent hits The Defiler with Defensive Assist, the whole squad gains 1 stack of <color=#FFFFFF>Adjudication</color>; when an Agent knocks down The Defiler attacking in mid-air, the whole squad gains 3 stacks of <color=#FFFFFF>Adjudication</color>; when an Agent activates or extends the Ether Veil, the whole squad gains 1 stack of <color=#FFFFFF>Adjudication</color>. <color=#FFFFFF>Adjudication</color> can stack up to 4 times and lasts for 40s. Repeated triggers reset the duration.\n· For each stack of <color=#FFFFFF>Adjudication</color>, the Agent's CRIT DMG <color=#2BAD00>increases by 7%</color>, Physical DMG <color=#2BAD00>increases by 7%</color>, and Electric DMG <color=#2BAD00>increases by 7%</color>.\n· The Defiler receives 25% less Attribute Anomaly DMG."
             },
             "69011903": {
               "title": "",
@@ -1064,7 +1064,7 @@
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 21849998.67,
+                    "hp": 23468517.09,
                     "attack": 2967.1515151515155,
                     "defence": 952.8000000000001,
                     "stun": 19977.350000000002,
@@ -1088,16 +1088,16 @@
           "b_rank_goal": 6000,
           "selectable_buff": {
             "69015401": {
-              "title": "69015401_Title",
-              "desc": "69015401_Description"
+              "title": "Wind Hymn",
+              "desc": "·  When there are <color=#FFFFFF>Assist</color> specialty Agents in the squad, the whole squad's CRIT DMG <color=#2BAD00>increases by 60%</color>, and their ATK <color=#2BAD00>increases by 10%</color>.\n· When an Agent hits an enemy, the attack ignores <color=#2BAD00>25%</color> of their <color=#A6C5FD>Wind DMG RES</color> and <color=#2BAD00>25%</color> of their <color=#F0D12B>Physical DMG RES</color>; <color=#FFFFFF>Basic Attack</color> DMG increases by <color=#2BAD00>40%</color>."
             },
             "69015402": {
-              "title": "69015402_Title",
-              "desc": "69015402_Description"
+              "title": "Sharp Flames",
+              "desc": "· After an <color=#FFFFFF>Armorer</color> specialty Agent triggers <color=#FFFFFF>Defensive Assist</color> and hits an enemy, the enemy accumulates <color=#2BAD00>5%</color> Daze (this effect can trigger once every 5s); when they hit an enemy, the attack ignores <color=#2BAD00>25%</color> of the enemy's <color=#FF5521>Fire DMG RES</color>.\n· When an Agent hits an enemy and triggers a critical hit, their DEF <color=#2BAD00>increases by 15%</color> for 5s. Repeated triggers reset the duration."
             },
             "69015403": {
-              "title": "69015403_Title",
-              "desc": "69015403_Description"
+              "title": "Dreadnet",
+              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents gain <color=#2BAD00>25% increased</color> <color=#2EB6FF>Electric DMG</color>, <color=#2BAD00>15% increased</color> <color=#2EB6FF>Electric Anomaly Buildup Rate</color>, and deal <color=#2BAD00>35% increased</color> <color=#FFFFFF>Disorder</color> DMG.\n· After an Agent inflicts an <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad deals <color=#2BAD00>25% increased</color> Attribute Anomaly DMG for 15s. Repeated triggers reset the duration."
             }
           }
         },
@@ -1160,16 +1160,16 @@
           "b_rank_goal": 6000,
           "selectable_buff": {
             "69015401": {
-              "title": "69015401_Title",
-              "desc": "69015401_Description"
+              "title": "Wind Hymn",
+              "desc": "·  When there are <color=#FFFFFF>Assist</color> specialty Agents in the squad, the whole squad's CRIT DMG <color=#2BAD00>increases by 60%</color>, and their ATK <color=#2BAD00>increases by 10%</color>.\n· When an Agent hits an enemy, the attack ignores <color=#2BAD00>25%</color> of their <color=#A6C5FD>Wind DMG RES</color> and <color=#2BAD00>25%</color> of their <color=#F0D12B>Physical DMG RES</color>; <color=#FFFFFF>Basic Attack</color> DMG increases by <color=#2BAD00>40%</color>."
             },
             "69015402": {
-              "title": "69015402_Title",
-              "desc": "69015402_Description"
+              "title": "Sharp Flames",
+              "desc": "· After an <color=#FFFFFF>Armorer</color> specialty Agent triggers <color=#FFFFFF>Defensive Assist</color> and hits an enemy, the enemy accumulates <color=#2BAD00>5%</color> Daze (this effect can trigger once every 5s); when they hit an enemy, the attack ignores <color=#2BAD00>25%</color> of the enemy's <color=#FF5521>Fire DMG RES</color>.\n· When an Agent hits an enemy and triggers a critical hit, their DEF <color=#2BAD00>increases by 15%</color> for 5s. Repeated triggers reset the duration."
             },
             "69015403": {
-              "title": "69015403_Title",
-              "desc": "69015403_Description"
+              "title": "Dreadnet",
+              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents gain <color=#2BAD00>25% increased</color> <color=#2EB6FF>Electric DMG</color>, <color=#2BAD00>15% increased</color> <color=#2EB6FF>Electric Anomaly Buildup Rate</color>, and deal <color=#2BAD00>35% increased</color> <color=#FFFFFF>Disorder</color> DMG.\n· After an Agent inflicts an <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad deals <color=#2BAD00>25% increased</color> Attribute Anomaly DMG for 15s. Repeated triggers reset the duration."
             }
           }
         },
@@ -1208,7 +1208,7 @@
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 27075544.919999998,
+                    "hp": 25947397.215,
                     "attack": 3286.6909090909094,
                     "defence": 952.8000000000001,
                     "stun": 23276.75,
@@ -1227,16 +1227,16 @@
           "b_rank_goal": 6000,
           "selectable_buff": {
             "69015401": {
-              "title": "69015401_Title",
-              "desc": "69015401_Description"
+              "title": "Wind Hymn",
+              "desc": "·  When there are <color=#FFFFFF>Assist</color> specialty Agents in the squad, the whole squad's CRIT DMG <color=#2BAD00>increases by 60%</color>, and their ATK <color=#2BAD00>increases by 10%</color>.\n· When an Agent hits an enemy, the attack ignores <color=#2BAD00>25%</color> of their <color=#A6C5FD>Wind DMG RES</color> and <color=#2BAD00>25%</color> of their <color=#F0D12B>Physical DMG RES</color>; <color=#FFFFFF>Basic Attack</color> DMG increases by <color=#2BAD00>40%</color>."
             },
             "69015402": {
-              "title": "69015402_Title",
-              "desc": "69015402_Description"
+              "title": "Sharp Flames",
+              "desc": "· After an <color=#FFFFFF>Armorer</color> specialty Agent triggers <color=#FFFFFF>Defensive Assist</color> and hits an enemy, the enemy accumulates <color=#2BAD00>5%</color> Daze (this effect can trigger once every 5s); when they hit an enemy, the attack ignores <color=#2BAD00>25%</color> of the enemy's <color=#FF5521>Fire DMG RES</color>.\n· When an Agent hits an enemy and triggers a critical hit, their DEF <color=#2BAD00>increases by 15%</color> for 5s. Repeated triggers reset the duration."
             },
             "69015403": {
-              "title": "69015403_Title",
-              "desc": "69015403_Description"
+              "title": "Dreadnet",
+              "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents gain <color=#2BAD00>25% increased</color> <color=#2EB6FF>Electric DMG</color>, <color=#2BAD00>15% increased</color> <color=#2EB6FF>Electric Anomaly Buildup Rate</color>, and deal <color=#2BAD00>35% increased</color> <color=#FFFFFF>Disorder</color> DMG.\n· After an Agent inflicts an <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad deals <color=#2BAD00>25% increased</color> Attribute Anomaly DMG for 15s. Repeated triggers reset the duration."
             }
           }
         }
